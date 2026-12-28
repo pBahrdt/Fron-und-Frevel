@@ -1,0 +1,11 @@
+/* Maus am Rechner: im Gespräch und in Fenstern frei, danach wieder gefangen */
+const S=require('./shot2.js');(async()=>{const t=await S({width:900,height:520}),{p,errs}=t,E=(f,a)=>p.evaluate(f,a);await p.waitForFunction(()=>GAME.BRAND&&GAME.LEB&&GAME.FROHN&&GAME.B.tiere.length>3,null,{timeout:180000});
+await E(()=>{window.SZECHT=1;const G=GAME;G.pause(true);G.begin();G.fresh();G.TON.T.modus=9;const n=G.NPCS.traubin;G.S.min=660;G.placeNpcs();n.on=true;G.B.land(n.x,n.z,true);G.P.x=n.x+1.4;G.P.z=n.z;G.P.y=WORLD.F(G.P.x,G.P.z);for(let i=0;i<20;i++){G.sim(.05)}G.step(.03)});
+const st=()=>E(()=>[GAME.mode,!!document.pointerLockElement]),w=async()=>{for(let i=0;i<3;i++){await E(()=>GAME.step(.03));await p.waitForTimeout(150)}},log=async n=>{await w();console.log(n,JSON.stringify(await st()))};let nr=0;const ok=(n,b)=>{if(!b)nr++;console.log(b?'ok  ':'FEHL',n)};
+await p.mouse.move(450,200);await p.mouse.click(450,200);await w();ok('Klick fängt die Maus',(await st())[1]);
+await E(()=>GAME.talk('traubin'));await w();ok('im Gespräch frei',!(await st())[1]);await p.mouse.click(450,60);await w();ok('Klick ins Bild fängt im Gespräch nicht',!(await st())[1]);await p.screenshot({path:'gfx/maus.png'});
+let z=0;while((await st())[0]==='dialog'&&z++<12){const b=await E(()=>{const q=[...document.querySelectorAll('#opts button')];const g=GAME.dlg;if(!q.length){return null}const r=q[q.length-1].getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2,q[q.length-1].textContent,document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.tagName]});if(b){console.log('  Antwort:',b[2].slice(0,50),b[3]);await p.mouse.click(b[0],b[1])}await w()}
+ok('Gespräch mit der Maus beendet',(await st())[0]!=='dialog');await log('danach');ok('danach wieder gefangen',(await st())[0]!=='play'||(await st())[1]);
+await p.keyboard.press('m');await w();ok('Karte: frei',(await st())[0]==='panel'&&!(await st())[1]);await p.click('#close');await w();ok('Karte zu: gefangen',(await st())[0]==='play'&&(await st())[1]);
+await E(()=>GAME.STADT.handel('hall'));await w();ok('Handel: frei',(await st())[0]==='panel'&&!(await st())[1]);await p.click('#close');await w();ok('Handel zu: gefangen',(await st())[1]);
+console.log(nr,'offen',errs.slice(0,3));await t.done()})()
