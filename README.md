@@ -34,12 +34,11 @@ Keine Magie. Keine Drachen. Kein Auserwählter. Nur Hunger, Obrigkeit und die Fr
 
 ## Wer hier zu Hause ist, wird stutzen
 
-Die Orte gibt es, aber das Spiel hat sie vereinfacht und zusammengerückt. Aus Kilometern wurden Minuten, und zwei Orte stehen für die Geschichte an einer anderen Stelle:
+Die Orte gibt es, aber das Spiel hat sie vereinfacht und zusammengerückt. Aus Kilometern wurden Minuten, und ein Ort steht für die Geschichte an einer anderen Stelle: **Der Gögelhof liegt in Wirklichkeit bei Ammertsweiler.** Im Spiel ist er der Nachbar des Waspenhofs südlich von Mainhardt.
 
-- **Der Gögelhof** liegt in Wirklichkeit bei Ammertsweiler. Im Spiel ist er der Nachbar des Waspenhofs südlich von Mainhardt.
-- **Das Neuwirtshaus** liegt in Wirklichkeit an der Hauptstraße zwischen Mainhardt und Öhringen. Im Spiel steht es zwischen Waspenhof und Mainhardt.
+Mit dem **Neuwirtshaus** ist das Wirtshaus des Räuberhauptmanns Heinrich Weiß gemeint, die spätere Linde in Mainhardt. Der gleichnamige Ort bei Geißelhardt, an der Straße nach Öhringen, kommt im Spiel nicht vor.
 
-![Zwei Karten nebeneinander: links die wirkliche Lage der Orte, rechts die Lage im Spiel. Gögelhof und Neuwirtshaus sind rot markiert, weil sie versetzt wurden](bilder/karte_orte.png)
+![Zwei Karten nebeneinander: links die wirkliche Lage der Orte, rechts die Lage im Spiel. Der Gögelhof ist rot markiert, weil er versetzt wurde](bilder/karte_orte.png)
 
 Auch Häuser, Wege und Höfe sind frei gestaltet. Die Menschen auf den Höfen sind erfunden, sofern das Archiv im Spiel nichts anderes sagt.
 
