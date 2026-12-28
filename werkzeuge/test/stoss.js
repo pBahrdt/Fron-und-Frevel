@@ -1,0 +1,18 @@
+(async()=>{const g=await require('./shot2')({width:844,height:390},true);const{p,errs}=g;const shot=n=>p.screenshot({path:'/home/claude/test/z_'+n+'.jpg',type:'jpeg',quality:88,timeout:120000});
+await p.waitForFunction(()=>GAME.HERDE&&GAME.HERDE.A.length&&GAME.LEB.rehe.length,null,{timeout:240000});
+const E=async(n,f,a)=>{try{console.log(n,JSON.stringify(await p.evaluate(f,a)))}catch(e){console.log(n,'FEHLER',e.message.slice(0,700))}};
+await p.evaluate(()=>{GAME.pause(true);GAME.begin();GAME.fresh();GAME.wetter({wolken:.32,regen:0,nass:0,trueb:0,dunst:.12,drift:1});window.S=()=>GAME.S;window.P=GAME.P;window.L=GAME.LEB;S().min=700;window.tx=[];new MutationObserver(m=>m.forEach(q=>q.addedNodes.forEach(n=>tx.push(n.textContent)))).observe(document.getElementById('toasts'),{childList:true});window.sim=s=>{for(let i=0;i<s*20;i++)GAME.sim(.05)};window.zeig=n=>{for(let i=0;i<n;i++)GAME.step(.04)};
+/* laeuft von a aus durch o hindurch; misst kleinste Entfernung */
+window.renn=(o,w,s,rennt)=>{const x=o.x,z=o.z;GAME.STADT.hin(x-Math.sin(w)*3,z-Math.cos(w)*3,w);GAME.cam.yaw=w;P.st=100;let mn=9,mv=0;GAME.keys.w=1;GAME.keys.shift=rennt?1:0;for(let i=0;i<s*20;i++){GAME.cam.yaw=w;GAME.sim(.05);mn=Math.min(mn,Math.hypot(o.x-P.x,o.z-P.z));mv=Math.max(mv,Math.hypot(o.x-x,o.z-z))}GAME.keys.w=0;GAME.keys.shift=0;return{naechst:+mn.toFixed(2),verschoben:+mv.toFixed(2),weiter:+((P.x-x)*Math.sin(w)+(P.z-z)*Math.cos(w)).toFixed(1)}}});
+const w=ms=>p.waitForTimeout(ms);
+await E('Anna gehend',()=>{const a=GAME.NPCS.anna;return renn(a,-1.4,3,0)});await w(200);await E(' sagt',()=>{const a=GAME.NPCS.anna,s=[a.x,a.z];sim(8);return[tx.slice(-1),'zurück am Platz',+Math.hypot(a.x-3.2,a.z-38.4).toFixed(2)]});
+await E('Noller rennend',()=>renn(GAME.NPCS.noller,1.2,3,1));await w(200);await E(' Bild',()=>{GAME.NPCS.noller.stoss=.4;zeig(2);return tx.slice(-1)});
+await E('Haas am Klotz',()=>renn(GAME.NPCS.haas,1.5,3,1));
+await E('Kuh quer',()=>{const a=GAME.HERDE.teil('noller')[0];a.yaw=0;return renn(a,Math.PI/2,3,0)});await E('Kuh rennend',()=>{const a=GAME.HERDE.teil('noller')[1];return renn(a,a.yaw+1.5,3,1)});
+await E('Ziege',()=>renn(GAME.HERDE.teil('mutter')[0],1,3,0));await E('Gaul',()=>renn(S().h.tiere[0],2.4,3,0));await E('Ochse',()=>renn(S().h.tiere[1],2.4,3,1));await E('Huhn',()=>renn(L.huehner[2],1,2,0));
+await E('Hall',()=>{GAME.STADT.hin(590,-330,0);sim(3);const V=GAME.STADT.VOLK,o=[];for(const r of['gruppe','geht','steh','hack']){const s=V.sicht.find(s=>s.rolle===r&&!s.pfad&&!s.innen);if(s)o.push([r,renn(s,.4,2.6,1)])}return o});await w(200);await E(' sagen',()=>tx.slice(-4));
+await E('dreimal derselbe',()=>{const n=GAME.NPCS.schoell;const r=S().rel.obrigkeit;for(let i=0;i<4;i++){n.wt=9;renn(n,1,2.5,1);sim(3.5)}return[tx.slice(-3),S().rel.obrigkeit-r]});
+await E('reitend',()=>{const d=S().h.tiere[0];GAME.HOF.los('reiten',0);const n=GAME.NPCS.anna;d.x=n.x-5;d.z=n.z;d.yaw=1.57;let mn=9;const x=n.x;GAME.keys.w=1;for(let i=0;i<90;i++){GAME.cam.yaw=1.57;GAME.sim(.05);mn=Math.min(mn,Math.hypot(d.x-n.x,d.z-n.z))}GAME.keys.w=0;const q=[+mn.toFixed(2),+Math.hypot(n.x-x).toFixed(1)];GAME.HOF.ab();return q});
+await E('Bild',()=>{const s=GAME.NPCS.noller;s.x=11.5;s.z=43.5;s.path=[];GAME.STADT.hin(10.4,43.2,1.3);GAME.cam.yaw=1.3;GAME.cam.pitch=.15;GAME.cam.snap=true;GAME.keys.w=1;GAME.keys.shift=1;for(let i=0;i<9;i++)GAME.step(.05);GAME.keys.w=0;GAME.keys.shift=0;GAME.step(.04);return[s.stoss,s.stark]});await shot('rempel');
+await E('ms',()=>{GAME.STADT.hin(590,-328,1);sim(1);const t=performance.now();for(let i=0;i<60;i++)GAME.sim(.016);return+((performance.now()-t)/60).toFixed(2)});
+console.log('Fehler',errs.filter(e=>!/ReadPix/.test(e)).slice(0,4));await g.done()})()

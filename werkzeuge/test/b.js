@@ -1,0 +1,8 @@
+(async () => { for (const [vp, m, t] of [[{ width: 390, height: 780 }, 1, 'p'], [{ width: 1200, height: 675 }, 0, 'q']]) { const { p, errs, shot, done } = await require('./shot')(vp, m);
+const run = f => p.evaluate(f); await run(() => { GAME.pause(true); GAME.quality(1); for (let i = 0; i < 3; i++) GAME.step(.05); }); await shot(t+0);
+await run(() => { GAME.begin(); GAME.fresh(); Object.assign(GAME.S.f, { start: 1, im_lager: 1, lager: 1 }); GAME.S.e = ['a_frey','zettel']; GAME.S.d = ['frey']; GAME.S.f.caspar_hilft = 1; GAME.S.min = 1100; GAME.placeNpcs(true); GAME.P.x = -113.4; GAME.P.z = -105; GAME.talk('veltin'); for (let i = 0; i < 25; i++) GAME.sim(.05); GAME.step(.05); }); await shot(t+1);
+await run(() => { document.querySelectorAll('#opts button')[2].click(); document.querySelector('#opts button').click(); let i = 0; while (GAME.F.st !== 'wind' && i++ < 300) GAME.sim(.033); for (i = 0; i < 9; i++) GAME.sim(.033); GAME.step(.03); }); await shot(t+2);
+await run(() => { GAME.load({ S: GAME.S, p: [98.5, 55.5, 0, 100], cam: [.25, .1] }); }); await p.waitForTimeout(50);
+console.log(t, errs); await done(); }
+const { p, errs, shot, done } = await require('./shot')({ width: 1200, height: 675 }); await p.evaluate(() => { GAME.pause(true); GAME.quality(1); GAME.begin(); GAME.fresh(); GAME.P.x = 90; GAME.P.z = 51; GAME.cam.yaw = .55; GAME.P.yaw = .5; GAME.S.min = 990; for (let i = 0; i < 12; i++) GAME.sim(.05); GAME.step(.05); }); await shot('q3');
+await p.evaluate(() => { GAME.P.x = -42; GAME.P.z = -48; GAME.cam.yaw = -2.4; GAME.P.yaw = -2.4; GAME.S.min = 1070; GAME.P.lamp = true; for (let i = 0; i < 12; i++) GAME.sim(.05); for (let i = 0; i < 40; i++) GAME.step(.05); }); await shot('q4'); console.log(errs); await done(); })();

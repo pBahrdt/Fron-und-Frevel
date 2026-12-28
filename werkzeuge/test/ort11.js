@@ -1,0 +1,5 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:900,height:440});const{p,errs,shot}=t,E=(f,a)=>p.evaluate(f,a);
+await E(()=>{GAME.begin();GAME.fresh();GAME.pause(true)});await p.waitForFunction(()=>GAME.WILD,null,{timeout:60000});
+const v=async(n,x,z,ax,az,pit=.05)=>{await E(([x,z,ax,az,pit])=>{const G=GAME;G.S.min=660;G.wetter({wolken:.3,regen:0,nass:0,trueb:0,dunst:.05,drift:0});G.B.land(x,z,true);G.P.x=x;G.P.z=z;G.P.y=WORLD.F(x,z);G.P.yaw=G.cam.yaw=Math.atan2(ax-x,az-z);G.cam.pitch=pit;G.cam.snap=true;G.sim(.1)},[x,z,ax,az,pit]);await p.waitForTimeout(5500);await E(()=>{for(let i=0;i<5;i++)GAME.step(.03)});await shot(n)};
+await v('o1',-62,-722,-84,-735);await v('o2',-108,-736,-116,-742);await v('o3',-60,-770,-20,-790);await v('o4',-560,-472,-600,-470);
+console.log(errs,await E(()=>{const o=[];for(let x=-70;x<=30;x+=10)o.push(x+': '+[-720,-740,-760,-780,-800,-820].map(z=>WORLD.H(x,z).toFixed(1)+(GAME.WILD.platz(x,z,.8)?'':'x')).join(' '));for(let x=-585;x<=-540;x+=9)o.push(x+': '+[-440,-456,-470,-486].map(z=>WORLD.H(x,z).toFixed(1)+(GAME.WILD.platz(x,z,.8)?'':'x')).join(' '));return o.join('\n')}));await t.done()})()

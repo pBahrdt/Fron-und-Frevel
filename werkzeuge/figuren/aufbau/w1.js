@@ -1,0 +1,2 @@
+const fs=require('fs');const b=fs.readFileSync('godot/daten/hoehen.bin'),h=new Float32Array(b.buffer.slice(b.byteOffset,b.byteOffset+b.length)),H=(x,z)=>h[Math.round((z+170)/1.5)*228+Math.round((x+170)/1.5)];module.exports=H;
+if(require.main===module){const y=H(3,33);require('./weltbild')([['w1.jpg',1280,720,[6.5,y+1.75,26.5],[-2,y+1.6,42],.95],['w2.jpg',1280,720,[16.5,H(16.5,-58)+1.9,-58],[21,H(21,-72)+1.1,-72],.95]],[['jakob',3.4,y,33.5,2.6],['anna',.2,H(0,36),36.6,.6]]);}

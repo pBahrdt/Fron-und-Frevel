@@ -1,0 +1,169 @@
+Fron & Frevel: Der Preis des Schweigens – Lizenz und verwendete Werke
+
+DAS SPIEL
+
+Copyright (C) 2026 Patrick Bahrdt
+
+Dieses Programm ist freie Software. Du darfst es unter den Bedingungen der
+GNU General Public License, Version 3, wie von der Free Software Foundation
+veröffentlicht, weitergeben und verändern. Es wird ohne jede Gewährleistung
+bereitgestellt, auch ohne die stillschweigende Gewähr der Marktreife oder der
+Eignung für einen bestimmten Zweck. Der Wortlaut steht in LICENSE.txt.
+SPDX-License-Identifier: GPL-3.0-only
+
+Das gilt für Programmtext, Spieltexte, Bilder, Klänge und Modelle, soweit sie
+für dieses Spiel entstanden sind. Umgesetzt mit Unterstützung von Claude
+(Anthropic). Die unten genannten fremden Werke behalten ihre eigene Lizenz.
+Rechte an Namen und Titel des Spiels werden damit nicht eingeräumt
+(Abschnitt 7 e der Lizenz).
+
+
+VERWENDETE WERKE
+
+Stand 28. Dezember 2026. Welche Datei aus welchem Werk stammt, steht im Inventar des Projekts (compliance/inventar.csv).
+Alle Bearbeitungen wurden für dieses Spiel gemacht. Die Nennung der Urheber bedeutet nicht, dass sie das Spiel unterstützen.
+
+
+1. PROGRAMM
+
+three.js
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Microsoft Rocketbox Avatar Library (Menschen, Tiere, Bewegungsaufnahmen; Kleidung und Haltungen bearbeitet)
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Aus der Rocketbox-Sammlung stammen Menschen, Bewegungsaufnahmen, Pferd, Ochse, Kuh, Ziege, Schaf, Schwein, Hund, Huhn, Enten, Gänse und Reh.
+Bearbeitet: Kleidung für 1768 neu gemalt, Körper umgeformt, Gangarten und Haltungen ergänzt. Fuchs, Wolf, Wildsau, Esel, Rothirsch, Rottier und die Jungtiere sind daraus umgeformt.
+
+
+2. OBERFLÄCHEN, BÄUME UND PFLANZEN – CC0 1.0
+Wortlaut: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Eine Nennung ist nicht vorgeschrieben. Sie geschieht hier aus Dank. Alle Werke wurden vereinfacht, umgefärbt oder neu gemischt.
+
+Poly Haven:
+- caban | Rico Cilliers, colormass | https://polyhaven.com/a/caban
+- dead_tree_trunk_02 | Jenelle van Heerden, Rico Cilliers | https://polyhaven.com/a/dead_tree_trunk_02
+- dry_branches_medium_01 | Rico Cilliers | https://polyhaven.com/a/dry_branches_medium_01
+- fabric_leather_02 | Rob Tuytel | https://polyhaven.com/a/fabric_leather_02
+- fern_02 | Rico Cilliers, Rob Tuytel | https://polyhaven.com/a/fern_02
+- fir_tree_01 | Rico Cilliers, Rob Tuytel | https://polyhaven.com/a/fir_tree_01
+- forest_ground_04 | Rico Cilliers, Rob Tuytel | https://polyhaven.com/a/forest_ground_04
+- forest_leaves_03 | Dimitrios Savva, Rob Tuytel | https://polyhaven.com/a/forest_leaves_03
+- grass_medium_02 | Rico Cilliers | https://polyhaven.com/a/grass_medium_02
+- hessian_230 | Rico Cilliers, colormass | https://polyhaven.com/a/hessian_230
+- jolcham_oak_bark_01 | Charlotte Baglioni | https://polyhaven.com/a/jolcham_oak_bark_01
+- leafy_grass | Charlotte Baglioni | https://polyhaven.com/a/leafy_grass
+- leaves_forest_ground | Dario Barresi, Dimitrios Savva | https://polyhaven.com/a/leaves_forest_ground
+- mud_forest | eye-candy.xyz | https://polyhaven.com/a/mud_forest
+- nettle_plant | Rico Cilliers, Rob Tuytel | https://polyhaven.com/a/nettle_plant
+- old_stone_wall | Charlotte Baglioni | https://polyhaven.com/a/old_stone_wall
+- pine_bark | Dimitrios Savva | https://polyhaven.com/a/pine_bark
+- pine_roots | Rob Tuytel | https://polyhaven.com/a/pine_roots
+- rock_moss_set_02 | Kless Gyzen | https://polyhaven.com/a/rock_moss_set_02
+- rough_linen | Rico Cilliers, colormass | https://polyhaven.com/a/rough_linen
+- rough_plaster_broken | Rob Tuytel | https://polyhaven.com/a/rough_plaster_broken
+- rough_wood | Rob Tuytel | https://polyhaven.com/a/rough_wood
+- shrub_02 | Rico Cilliers | https://polyhaven.com/a/shrub_02
+- tree_small_02 | Rico Cilliers | https://polyhaven.com/a/tree_small_02
+- tree_stump_01 | Rob Tuytel | https://polyhaven.com/a/tree_stump_01
+- weathered_planks | Dario Barresi, Dimitrios Savva | https://polyhaven.com/a/weathered_planks
+- white_plaster_rough_01 | Rob Tuytel | https://polyhaven.com/a/white_plaster_rough_01
+- withered_grass | Charlotte Baglioni | https://polyhaven.com/a/withered_grass
+
+ambientCG:
+- ThatchedRoof001A | ambientCG | https://ambientcg.com/a/ThatchedRoof001A
+
+
+3. GERÄUSCHE – CC0 1.0, über OpenGameArt.org
+Geschnitten, gefiltert und gemischt.
+
+- 10 Book Page Flips | StarNinjas | https://opengameart.org/content/10-book-page-flips
+- 100 CC0 Metal and Wood SFX | rubberduck | https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+- 100 CC0 SFX #2 | rubberduck | https://opengameart.org/content/100-cc0-sfx-2
+- 15 Vocal Male Strain/Hurt/Pain/Jump Sounds | qubodup | https://opengameart.org/content/15-vocal-male-strainhurtpainjump-sounds
+- 20 Rustles of Dry Leaves | qubodup | https://opengameart.org/content/20-rustles-dry-leaves
+- 25 CC0 Bang/Firework SFX | rubberduck | https://opengameart.org/content/25-cc0-bang-firework-sfx
+- 35 Wooden Cracks/Hits/Destructions | qubodup | https://opengameart.org/content/35-wooden-crackshitsdestructions
+- 37 Hits/Punches | qubodup | https://opengameart.org/content/37-hitspunches
+- 6 Short Water Splashes (pdsounds.org, gemeinfrei) | qubodup | https://opengameart.org/content/6-short-water-splashes
+- 7 Eating Crunches | StarNinjas | https://opengameart.org/content/7-eating-crunches
+- 75 CC0 Breaking/Falling/Hit SFX | rubberduck | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+- 80 CC0 Creature SFX | rubberduck | https://opengameart.org/content/80-cc0-creature-sfx
+- Ambient Bird Sounds | isaiah658 | https://opengameart.org/content/ambient-bird-sounds
+- Baby Animals Sounds Pack | Technopeasant | https://opengameart.org/content/baby-animals-sounds-pack
+- Coin Sounds | syncopika | https://opengameart.org/content/coin-sounds
+- Crickets Ambient Noise | Wolfgang_ | https://opengameart.org/content/crickets-ambient-noise-loopable
+- Crow Caw | zeroisnotnull | https://opengameart.org/content/crow-caw
+- Crows Singing | IgnasD | https://opengameart.org/content/crows-singing
+- Different Steps on Wood, Stone, Leaves, Gravel and Mud | TinyWorlds | https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud
+- Dog Growl | bonebrah | https://opengameart.org/content/dog-growl
+- Dog Snarl Grunt Grumble | qubodup | https://opengameart.org/content/dog-snarl-grunt-grumble
+- Fantasy Sound Effects (Tinysized SFX) | Vehicle (Jan Schupke) | https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx
+- Fantozzi's Footsteps | qubodup | https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+- Fireplace Sound Loop | PagDev | https://opengameart.org/content/fireplace-sound-loop
+- Forest Bird Sounds | pauliuw | https://opengameart.org/content/forest-bird-sounds
+- Horse Trotting | EZduzziteh | https://opengameart.org/content/horse-trotting
+- Large Wings Flap (nach „fast simple chop 5“, dave.des, freesound.org, CC0) | AntumDeluge | https://opengameart.org/content/large-wings-flap
+- Medieval Sound Effects: Weapon Impacts | MedicineStorm | https://opengameart.org/content/medieval-sound-effects-weapon-impacts
+- Open Chest SFX | Oiboo | https://opengameart.org/content/open-chest-sfx
+- Swish: Bamboo Stick Weapon Swhoshes | qubodup | https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes
+- Tree Creaking | AntumDeluge | https://opengameart.org/content/tree-creaking
+- Various Sound Effects | laleksic | https://opengameart.org/content/various-sound-effects
+- Waterflow Sound | TyberiusGames | https://opengameart.org/content/waterflow-sound
+- Windy Ambient Noise | Some Weirdo | https://opengameart.org/content/windy-ambient-noise
+
+
+4. STIMMEN
+Alle Dialoge sind künstlich erzeugt. Niemand hat sie eingesprochen, und keine Stimme ahmt eine bestimmte Person nach.
+Erzeugt mit Kitten TTS 2 Nano, deutsche Ausgabe, von KittenML (Apache License, Version 2.0, http://www.apache.org/licenses/LICENSE-2.0), danach je Rolle in Klangfarbe, Tonhöhe und Tempo verändert. Das Sprachmodell selbst ist im Spiel nicht enthalten.
+
+
+5. SCHRIFTEN
+Grenze (Copyright 2019, The Grenze Project Authors, https://github.com/Omnibus-Type/Grenze) und Grenze Gotisch (Copyright 2020 The Grenze Gotisch Project Authors, https://github.com/Omnibus-Type/Grenze-Gotisch).
+SIL Open Font License 1.1, Wortlaut in schrift/OFL.txt. Unverändert, nur als WOFF verpackt.
+
+
+6. EIGENS FÜR DIESES SPIEL GEMACHT
+Musik, Klang der Zwischenszenen (auch Schreie und Gelächter), Regen, Enten- und Gänserufe, Wolfsgeheul, Eulenrufe, Taubengurren: im Rechner erzeugt, ohne fremde Aufnahmen.
+Hasen, Stallhasen, Wildtiere, Vögel, Fische, Krebse, Lurche und Insekten, Sträucher, Wiesenkräuter, Gräser, Pflaster, Dächer, Quader, Felswände, Himmel, Häuser, Werkzeuge und Symbole: errechnet, ohne fremde Vorlagen. Zwei Farnbüschel in der Wiese stammen aus fern_02 (siehe 2.).
+Aussehen aller Figuren frei gestaltet. Von den Mainhardter Räubern ist kein Bildnis bekannt.

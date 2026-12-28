@@ -1,0 +1,5 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:560,height:700},false);const{p,errs}=t,E=(f,a)=>p.evaluate(f,a);await p.waitForFunction(()=>GAME.SZ&&GAME.LEB&&GAME.FROHN&&GAME.B.tiere.length>3,null,{timeout:180000});
+await E(async()=>{window.SZECHT=1;const G=GAME;G.begin();G.fresh();G.pause(true);await G.B.NA.lade();G.S.min=800;for(const k of['axt','messer','schaufel','hacke','eimer','sense','hammer','flinte','brot','apfel','salz','feuerstahl'])G.LEB.gib(k,1,true);G.P.x=-3;G.P.z=41;G.P.yaw=.4;G.P.y=WORLD.F(-3,41)});
+for(const k of['axt','messer','schaufel','hacke','eimer','sense','hammer','flinte','brot','salz','laterne']){await E(k=>{const G=GAME;G.P.lamp=k==='laterne';if(k!=='laterne')G.HAND.nimm(k,true);else G.HAND.nimm('',true);const a=G.P.yaw-.9;G.kamFest=[[G.P.x+Math.sin(a)*2.1,G.P.y+1.2,G.P.z+Math.cos(a)*2.1],[G.P.x,G.P.y+.95,G.P.z]];for(let i=0;i<14;i++)G.step(.06)},k);await p.waitForTimeout(150);await E(()=>GAME.step(.001));await p.screenshot({path:`gfx/h_${k}.png`})}
+await E(()=>{GAME.menue&&GAME.menue('beutel');GAME.HAND.auf&&0});console.log(errs);
+await t.done()})()

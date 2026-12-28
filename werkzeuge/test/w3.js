@@ -1,0 +1,13 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:412,height:860},true);const{p,errs,shot}=t,E=(f,a)=>p.evaluate(f,a);let nok=0;const ok=(n,v,x='')=>{if(!v)nok++;console.log(v?'ok   ':'FEHLT',n,x)};
+await E(()=>{const G=GAME;G.begin();G.fresh();G.pause(true);G.S.min=600;window.sim=(s,d=.04)=>{for(let i=0;i<s/d;i++)G.sim(d)};window.K=G.WERK});await p.waitForFunction(()=>K.bereit,null,{timeout:120000});
+// Berufeseite
+await E(()=>{sim(.3);GAME.LEB.beutel?GAME.LEB.beutel('beruf'):0});await p.waitForTimeout(400);const n=await p.locator('[data-wohin]').count();ok('Berufe mit Weg',n>=30,n+' von '+await p.locator('.hist li').count());await p.locator('[data-wohin=imker]').scrollIntoViewIfNeeded();await p.locator('[data-wohin=imker]').tap();await shot('b1');ok('Ziel gesetzt',await E(()=>GAME.S.h.werkZiel==='imker'&&!!K.ziel()));await E(()=>{GAME.closePanel();const O=K.ORT.imker;GAME.P.x=O.x+2;GAME.P.z=O.z+2;sim(.5)});ok('Ziel erreicht',await E(()=>GAME.S.h.werkZiel===''));
+// Nacht: niemand da
+await E(()=>{GAME.S.min=22*60;GAME.placeNpcs();sim(1.5)});ok('nachts zu',await E(()=>!GAME.NPCS.imker.on));await E(()=>{GAME.S.min=9*60;GAME.S.tage++;GAME.placeNpcs();sim(1.5)});ok('morgens da',await E(()=>GAME.NPCS.imker.on));
+// Speichern und Laden, Rang
+await E(()=>{GAME.S.h.werk={imker:{zahl:3,best:.9,sah:1}};GAME.S.h.beruf.imker=21;GAME.save();GAME.S.h.werk={};GAME.load(GAME.stored())});ok('Stand geladen',await E(()=>GAME.S.h.werk.imker.zahl===3&&GAME.HOF.rang('imker')===2));
+await E(()=>{K.beginne('imker',false);sim(3)});ok('Geselle ohne Zone',await E(()=>K.m.r===2));await p.locator('#uweg').tap();await E(()=>sim(.3));ok('Aufhören geht',await E(()=>!K.m&&GAME.mode==='play'));const P=await E(()=>[GAME.P.x,GAME.P.z,K.ORT.imker.x,K.ORT.imker.z]);await E(()=>{const q={x:GAME.P.x,z:GAME.P.z};WORLD.collide(q,.3);window.qq=Math.hypot(q.x-GAME.P.x,q.z-GAME.P.z)});ok('steht frei',await E(()=>qq<.05));
+for(const id of Object.keys(await E(()=>K.PLATZ))){const r=await E(id=>{const O=K.ORT[id],q=WORLD.bau.toW(O.x,O.z,O.r,O.f?1.2:.9,1.9),w={x:q[0],z:q[1]};WORLD.collide(w,.3);return Math.hypot(w.x-q[0],w.z-q[1])},id);if(r>.05)ok(id+' Ausstieg frei',0,r.toFixed(2))}
+// zweiter Lauf direkt nach Aufhören, Tastatur
+await E(()=>{K.beginne('korber',false);sim(1)});await p.keyboard.down('d');await E(()=>sim(.1));await p.keyboard.up('d');await E(()=>sim(.1));await p.keyboard.down('a');await E(()=>sim(.1));await p.keyboard.up('a');await E(()=>sim(.1));ok('Tasten links/rechts',await E(()=>K.m.Z[0].i===2),await E(()=>K.m.Z[0].r.join()));await p.keyboard.press('Escape');await E(()=>sim(.2));ok('Esc',await E(()=>!K.m));
+console.log(nok,'offen',errs.length?errs.slice(0,3):'keine Fehler');await t.done()})()

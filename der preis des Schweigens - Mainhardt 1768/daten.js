@@ -1,0 +1,2 @@
+/* Binärdaten (Netze, Bewegungen) liegen als Text in .bin.json, damit jeder Server sie auch ohne Anmeldung ausliefert */
+export const bin = async url => { const r = await fetch(url+'.json'); if (!r.ok) throw Error(url+' '+r.status); const t = await r.json(); if (Uint8Array.fromBase64) return Uint8Array.fromBase64(t).buffer; const s = atob(t), b = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) b[i] = s.charCodeAt(i); return b.buffer; };

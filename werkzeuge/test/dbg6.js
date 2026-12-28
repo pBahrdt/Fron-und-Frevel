@@ -1,0 +1,2 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:500,height:400}),{p,errs}=t;await p.waitForFunction(()=>GAME.ABSP,null,{timeout:90000});
+console.log(await p.evaluate(()=>{const G=GAME;G.begin();G.fresh();const o=[G.HOF.datum(G.S.tage).text];for(const q of G.FROHN.FR.filter(q=>q.t==='apfel')){G.STADT.hin(q.x+1.6,q.z,-1.57);for(let i=0;i<10;i++)G.sim(.05);const L=[];G.FROHN.ziele((...a)=>L.push(a[3]));o.push([q.x,q.z,G.P.x,G.P.z,G.mode,G.target&&G.target.label,L.join()].join(','))}return o.join('\n')}),errs);await t.done()})()

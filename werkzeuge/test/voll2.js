@@ -1,0 +1,7 @@
+/* Vollbild gesperrt: gar nicht vorhanden / beim Tipp abgelehnt */
+const S=require('./shot2.js');(async()=>{const t=await S({width:390,height:780},1);const{p,errs}=t;
+const los=async()=>{await p.reload();await p.waitForFunction(()=>typeof GAME!=='undefined'&&!document.getElementById('start').hidden&&document.querySelector('[data-m=opt]'),null,{timeout:90000});await p.evaluate(()=>GAME.pause(true));await p.waitForTimeout(500)};
+await p.addInitScript(()=>{if(sessionStorage.art==='weg')for(const k of['fullscreenEnabled','webkitFullscreenEnabled'])Object.defineProperty(Document.prototype,k,{get:()=>false});else Element.prototype.requestFullscreen=()=>Promise.reject(new TypeError('nein'))});
+const st=()=>p.evaluate(()=>[document.getElementById('bVoll').hidden,document.querySelector('.vollh')&&document.querySelector('.vollh').hidden,document.querySelector('[data-ow="voll:1"]')&&document.querySelector('[data-ow="voll:1"]').disabled,document.getElementById('toasts').textContent]);
+await los();await p.click('#bVoll');await p.waitForTimeout(500);await t.shot('v_nein');console.log('abgelehnt',await st());await p.click('[data-m=opt]');await p.waitForTimeout(300);console.log('Optionen',await st());
+await p.evaluate(()=>{sessionStorage.art='weg'});await los();await p.click('[data-m=opt]');await p.waitForTimeout(400);console.log('fehlt',await st(),errs);await t.shot('v_ohne');await t.done()})();

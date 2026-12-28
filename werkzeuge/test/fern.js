@@ -1,0 +1,4 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:1000,height:560});const{p,errs,shot}=t;p.on('console',m=>{if(!/GPU stall|GL Driver/.test(m.text()))console.log('C',m.text().slice(0,500))});
+await p.evaluate(()=>{GAME.begin();GAME.fresh();GAME.pause(true);GAME.S.min=780;const G=GAME;G.P.x=0;G.P.z=60;G.B.land(0,60,true);G.P.yaw=G.cam.yaw=3.1;G.cam.pitch=.1;G.cam.snap=true;for(let i=0;i<10;i++)G.sim(.05)});await p.waitForTimeout(3500);await p.evaluate(()=>{for(let i=0;i<4;i++)GAME.step(.033)});
+console.log(JSON.stringify(await p.evaluate(()=>GAME.B.wald.map(w=>({k:w.k.count,f:w.f.count,vis:w.f.visible,lay:w.f.layers.mask,img:w.f.material.map&&[w.f.material.map.image?.width,w.f.material.map.version],at:w.f.material.alphaTest,par:!!w.f.parent,geo:w.f.geometry.attributes.position.count,bs:w.f.boundingSphere,fc:w.f.frustumCulled})))));
+console.log(errs);await t.done()})()

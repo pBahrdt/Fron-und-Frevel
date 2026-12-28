@@ -1,0 +1,3 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:900,height:420});const{p}=t,E=(f,a)=>p.evaluate(f,a);
+await E(()=>{GAME.begin();GAME.fresh();GAME.pause(true);const G=GAME;G.B.land(74,-496,true);G.P.x=74;G.P.z=-490;for(let i=0;i<5;i++)G.sim(.1)});
+console.log(await E(()=>{const W=WORLD,L=W.LAND;const near=(l,r,x=74,z=-496)=>(l||[]).filter(b=>b&&Math.hypot(b.x-x,b.z-z)<r);return JSON.stringify({land:Object.keys(L),W:Object.keys(W),b:near(W.boxes,44).slice(0,60).map(b=>[b.x,b.z,b.w,b.d,Math.atan2(b.s,b.c),b.h].map(v=>+v.toFixed(2))),d:near(W.doors,44).map(d=>({...d})),g:Object.keys(GAME),clips:Object.keys((window.CLIPS||{}))},(k,v)=>typeof v==='function'?undefined:v).slice(0,9000)}));await t.done()})()

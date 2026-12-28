@@ -1,0 +1,3 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:760,height:430});const{p,shot}=t,E=(f,a)=>p.evaluate(f,a);
+await E(()=>{GAME.begin();GAME.fresh();GAME.pause(true);GAME.S.min=660;GAME.wetter({wolken:.3,regen:0,nass:0,trueb:0,dunst:.05,drift:0});const G=GAME;G.B.land(100,-499,true);G.P.x=103;G.P.z=-499;G.P.yaw=G.cam.yaw=-1.57;G.cam.snap=true;G.sim(.1)});await p.waitForTimeout(5000);await E(()=>{for(let i=0;i<5;i++)GAME.step(.03)});await shot('o1');
+await E(()=>{const G=GAME;G.P.x=-50;G.P.z=-352;G.B.land(-50,-352,true);G.cam.yaw=G.P.yaw=-1.9;G.cam.snap=true;G.sim(.1)});await p.waitForTimeout(5000);await E(()=>{for(let i=0;i<5;i++)GAME.step(.03)});await shot('o2');await t.done()})()

@@ -1,0 +1,4 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:900,height:440});const{p,errs,shot}=t,E=(f,a)=>p.evaluate(f,a);
+await E(()=>{const G=GAME;G.begin();G.fresh();G.pause(true);G.wetter({wolken:.3,regen:0,nass:0,trueb:0,dunst:.05,drift:0});Object.assign(G.S.f,{start:1,tag2:1,entschieden:1,lager:1,zins:1});G.S.tage=1092;G.S.min=700;G.S.h.haupt={k:G.AKT.DRITT+5,s:4,d:{v:{mist:1}}};G.AKT.neuerStand();G.sim(.1)});await p.waitForFunction(()=>GAME.WILD,null,{timeout:90000});
+const v=async(n,x,z,ax,az)=>{await E(([x,z,ax,az])=>{const G=GAME;G.B.land(x,z,true);G.P.x=x;G.P.z=z;G.P.y=WORLD.F(x,z);G.P.yaw=G.cam.yaw=Math.atan2(ax-x,az-z)+.4;G.cam.pitch=.15;G.cam.snap=true;G.sim(.1)},[x,z,ax,az]);await p.waitForTimeout(4000);await E(()=>{for(let i=0;i<4;i++)GAME.step(.03)});await shot(n)};
+await v('o1',-31,57,-28.2,59.4);await v('o2',-43,53,-45.2,55.2);await v('o3',-50,49,-52.6,47.4);console.log(errs);await t.done()})()

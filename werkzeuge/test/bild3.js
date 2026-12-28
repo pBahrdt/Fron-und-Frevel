@@ -1,0 +1,7 @@
+(async()=>{const g=await require('./shot2')({width:844,height:390},true);const{p,errs}=g;const shot=n=>p.screenshot({path:'/home/claude/test/w_'+n+'.jpg',type:'jpeg',quality:82,timeout:120000});
+await p.waitForFunction(()=>GAME.STADT&&GAME.HOF.tiere().length&&GAME.LEB.rehe.length,null,{timeout:200000});
+await p.evaluate(()=>{GAME.pause(true);GAME.begin();GAME.fresh();window.S=()=>GAME.S;window.sim=s=>{for(let i=0;i<s*20;i++)GAME.sim(.05)};window.zeig=n=>{for(let i=0;i<n;i++)GAME.step(.04)};window.hin=(x,z,yaw,pi=.08,min=720)=>{S().min=min;GAME.STADT.hin(x,z,yaw);GAME.cam.pitch=pi;GAME.cam.snap=true;sim(.4);zeig(2)};window.mem=()=>{const m=GAME.B.r.info.memory;return[m.geometries,m.textures,GAME.B.KT.size,WORLD.boxes.length,WORLD.glow.length]}});
+const tag=(m,t)=>p.evaluate(([m,t])=>{S().tage=Math.round((Date.UTC(1769,m-1,t)-Date.UTC(1768,9,14))/864e5)+1},[m,t]);
+await tag(4,2);await p.evaluate(()=>{hin(55,-336,-.35);sim(2);zeig(6)});await p.waitForTimeout(3000);await p.evaluate(()=>{sim(1);zeig(6)});await shot('markttag');console.log(await p.evaluate(()=>[GAME.STADT.marktTag(),GAME.HOF.heute(),GAME.STADT.kauf('mainhardt','salz')]));
+await tag(6,10);await p.evaluate(()=>{hin(505,-331.5,.5,.12);zeig(6)});await shot('kocher');await p.evaluate(()=>{hin(50,-421,2.2,.2);zeig(6)});await shot('brettach');await p.evaluate(()=>{hin(518,-300,2.6,.06);sim(1);zeig(6)});await p.waitForTimeout(2000);await p.evaluate(()=>zeig(6));await shot('sieder');
+console.log('Fehler',errs.slice(0,5));await g.done()})();

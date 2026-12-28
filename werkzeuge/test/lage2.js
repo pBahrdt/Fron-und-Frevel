@@ -1,0 +1,4 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:900,height:560});const{p}=t;
+console.log(JSON.stringify(await p.evaluate(()=>{const W=WORLD,K=[];for(let x=-90;x<=10;x+=2)for(let z=10;z<=110;z+=2){const R=7.5;let mi=1e9,ma=-1e9,bad=0;for(let a=-R;a<=R;a+=1.5)for(let b=-R;b<=R;b+=1.5){const h=W.H(x+a,z+b);mi=Math.min(mi,h);ma=Math.max(ma,h);if(W.pathDist(x+a,z+b)<1.8)bad+=.2}
+const tr=W.trees.filter(t=>Math.abs(t.x-x)<R+.8&&Math.abs(t.z-z)<R+.8).length,bu=W.bushes.filter(t=>Math.abs(t.x-x)<R&&Math.abs(t.z-z)<R).length,bx=W.boxes.filter(t=>Math.abs(t.x-x)<R+(t.w||1)+1&&Math.abs(t.z-z)<R+(t.d||1)+1).length;K.push([x,z,+(ma-mi).toFixed(1),+bad.toFixed(1),tr,bu,bx,Math.hypot(x+39,z-62)|0])}
+return K.filter(k=>k[3]<.5&&k[2]<4&&k[6]==0).sort((a,b)=>a[4]*8+a[7]+a[5]*3-b[4]*8-b[7]-b[5]*3).slice(0,16).map(k=>k.join('/'))})));await t.done()})()

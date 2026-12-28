@@ -1,0 +1,10 @@
+/* Aufnahmen aller Bauzustände, Zustand direkt gesetzt */
+const S=require('./shot2.js');(async()=>{const t=await S({width:900,height:560});const{p,errs,shot}=t;
+await p.waitForFunction(()=>GAME.BRAND&&GAME.POST&&GAME.POST.wagen&&GAME.AKT,null,{timeout:120000});
+await p.evaluate(()=>{const G=GAME;G.pause(true);G.begin();G.fresh();G.pause(true);G.TON.T.modus=9;G.S.f.start=1;G.S.min=690;window.lok=(a,b)=>G.BRAND.w(a,b);window.sim=n=>{for(let i=0;i<n;i++)G.sim(.05)};window.kam=(a,b,h,c=0,d=0,e=1.6)=>{const[x,z]=lok(a,b),[u,v]=lok(c,d),y=WORLD.H(-5,-2);G.kamFest=[[x,y+h,z],[u,y+e,v]]};const[x,z]=lok(-1.5,9);Object.assign(G.P,{x,z,y:WORLD.H(x,z),yaw:-1.6});G.cam.snap=true;sim(30)});await p.waitForTimeout(5000);
+const Z=[['z0',{},{},1],['z1',{schwelle:2,staender:2},{balken:6,lehm:8,stroh:10},4],['z2',{schwelle:2,staender:4,raehm:2,sparren:2},{lehm:8,stroh:10},4],['z3',{schwelle:2,staender:4,raehm:2,sparren:2,lehm:3},{lehm:2,stroh:10},4],['z4',{schwelle:2,staender:4,raehm:2,sparren:2,lehm:4,dach:1},{stroh:5},4],['z5',{},{},6]];
+const nur=process.env.Z;for(const[n,b,m,s]of Z){if(nur&&!nur.split(',').includes(n))continue;await p.evaluate(([b,m,s])=>{const G=GAME;Object.assign(G.S.h.brand,{b,m,s});G.S.q.brand=s===6?2:1;if(s===6)G.S.f.br_haus=1;G.BRAND.neuerStand();G.placeNpcs&&G.placeNpcs();sim(6);kam(7.5,10.5,3.6,0,0,1.9);sim(4);G.step(.02)},[b,m,s]);await p.waitForTimeout(1200);await p.evaluate(()=>{sim(4);GAME.step(.02)});await shot('br_'+n)}
+await p.evaluate(()=>{const G=GAME;G.kamFest=null;const[x,z]=lok(-.6,1.2);Object.assign(G.P,{x,z,y:WORLD.F(x,z),yaw:1.5+Math.PI});G.cam.yaw=1.5+.3;G.cam.snap=true;for(const d of WORLD.doors)if(d.haus==='brand'){d.zu=false}sim(6);G.step(.02)});await shot('br_z6');
+await p.evaluate(()=>{const G=GAME;G.S.l.mued=62;G.LEB.beutel('beutel');G.step(.02)});await shot('br_z7');
+await p.evaluate(()=>{GAME.closePanel();const[x,z]=lok(1,9);Object.assign(GAME.P,{x,z,y:WORLD.H(x,z)});GAME.S.min=1250;GAME.placeNpcs&&GAME.placeNpcs();kam(5,9.5,2.4,0,0,1.7);sim(6);GAME.step(.02)});await shot('br_z8');
+console.log(errs.slice(0,4));await t.done()})();

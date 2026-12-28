@@ -1,0 +1,7 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:760,height:430});const{p,errs,shot}=t;const E=(f,a)=>p.evaluate(f,a);
+await E(()=>{GAME.begin();GAME.fresh();GAME.pause(true);GAME.S.min=12*60;GAME.wetter({wolken:.3,regen:0,nass:0,trueb:0,dunst:.1,drift:0});document.getElementById('hud').style.display='none'});
+const O={pfed:[-60,-690,Math.atan2(-30,-45),.02],pfed2:[-72,-735,-1.57,-.02],maien:[-413,-566,Math.atan2(-9,-42),-.02],neuh:[-360,-494,-1.55,.05],ammert:[-200,-388,Math.atan2(-48,-42),.05],hohen:[-40,-388,-1.6,.05],geissel:[80,-572,3.1,.05],croeff:[800,-402,1.45,.08],halltor:[575,-440,3.2-3.14,.0],halltor2:[572,-362,3.14,0],oehr:[-26,-866,-1.57,0],bruecke:[-46,-428,-2.2,.1]};
+const nur=[];
+for(const n of nur){const o=O[n];await E(([x,z,y,q])=>{const G=GAME;G.B.land(x,z,true);G.P.x=x;G.P.z=z;G.P.y=WORLD.LAND.H(x,z);G.P.yaw=G.cam.yaw=y;G.cam.pitch=q;G.cam.snap=true;for(let i=0;i<10;i++)G.sim(.05)},o);await p.waitForTimeout(3500);await E(()=>{for(let i=0;i<20;i++)GAME.sim(.05);for(let i=0;i<4;i++)GAME.step(.033)});await shot('or_'+n)}
+if(1){const d=await E(()=>{const G=GAME;for(const k in WORLD.LAND.ORTE)G.S.seen.includes(k)||G.S.seen.push(k);const c=document.createElement('canvas');c.width=1000;c.height=1520;const x=c.getContext('2d');G.STADT.karte(x);return c.toDataURL('image/jpeg',.9)});require('fs').writeFileSync('or_karte.jpg',Buffer.from(d.split(',')[1],'base64'))}
+console.log(errs);await t.done()})()

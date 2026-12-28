@@ -1,0 +1,5 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:900,height:560});const{p,errs,shot}=t;const E=(f,a)=>p.evaluate(f,a);p.on('console',m=>{if(/^#/.test(m.text()))console.log(m.text())});
+await E(()=>{const G=GAME;G.begin();G.fresh();G.pause(true);G.TON.T.modus=9;G.S.min=690;G.wetter({wolken:.3,regen:0,nass:0,trueb:0,dunst:.05,drift:0});window.sim=(s,d=.05)=>{for(let i=0;i<s/d;i++)G.sim(d)};document.getElementById('hud').style.display='none'});
+const L=JSON.parse(process.argv[2]);for(const [n,x,y,z,ax,ay,az] of L){await E(([x,y,z,ax,ay,az])=>{const G=GAME,P=G.P;G.B.land(x,z,true);P.x=x;P.z=z;P.y=WORLD.F(x,z);sim(.1);const r=G.camFrei=1;G.camera0=[x,y,z,ax,ay,az]},[x,y,z,ax,ay,az]);await p.waitForTimeout(3500);
+await E(([x,y,z,ax,ay,az])=>{const G=GAME;const Y=WORLD.H(ax,az);G.P.x=x;G.P.z=z;for(let i=0;i<3;i++){G.cam.eye=[x,WORLD.H(x,z)+y,z];G.cam.at=[ax,Y+ay,az];G.draw(.03)}},[x,y,z,ax,ay,az]);await shot('mh_'+n)}
+console.log(errs.join('\n')||'keine Fehler');await t.done()})()

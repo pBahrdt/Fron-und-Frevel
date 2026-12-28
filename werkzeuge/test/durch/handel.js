@@ -1,0 +1,18 @@
+(async()=>{const g=await require('../shot2')({width:390,height:780},true);const{p,errs}=g;const shot=n=>p.screenshot({path:'/home/claude/test/h_'+n+'.jpg',type:'jpeg',quality:82,timeout:120000});
+await p.waitForFunction(()=>GAME.STADT&&GAME.HOF&&GAME.HOF.tiere().length&&GAME.LEB&&GAME.LEB.rehe.length,null,{timeout:200000});
+const E=async(n,f,a)=>{try{console.log(n,JSON.stringify(await p.evaluate(f,a)))}catch(e){console.log(n,'FEHLER',e.message.slice(0,500))}};
+await p.evaluate(()=>{GAME.pause(true);GAME.begin();GAME.fresh();window.S=()=>GAME.S;window.sim=s=>{for(let i=0;i<s*20;i++)GAME.sim(.05)};window.zeig=n=>{for(let i=0;i<(n||6);i++)GAME.step(.04)};window.D=GAME.STADT;window.LE=GAME.LEB;window.HO=GAME.HOF;S().min=540;S().fl=3;
+ window.zu=id=>{sim(.4);const n=GAME.NPCS?GAME.NPCS[id]:null;return n&&[n.x,n.z]}});
+await E('Preise',()=>['hall','oehringen','mainhardt'].map(o=>[o,...['salz','tuch','wein','leder','kohle'].map(w=>w+' '+D.kauf(o,w)+'/'+D.verkauf(o,w))]));
+await E('Reise',()=>{D.reise();return[...document.querySelectorAll('#panelIn button')].map(b=>b.textContent+(b.disabled?' (zu)':''))});await shot('reise');
+await p.evaluate(()=>document.querySelector('#panelIn button[data-k=hall]').click());await p.waitForTimeout(3500);
+await E('angekommen',()=>{sim(1);return[GAME.P.x|0,GAME.P.z|0,S().min,S().fl,S().h.kr,D.ortHier(),GAME.mode]});
+await E('Marktfrau',()=>{const n=GAME.NPCS.markt;GAME.P.x=n.x+Math.sin(n.yaw)*1.9;GAME.P.z=n.z+Math.cos(n.yaw)*1.5;GAME.P.yaw=GAME.cam.yaw=n.yaw+Math.PI;GAME.cam.snap=true;sim(.5);zeig(3);return[n,GAME.target&&GAME.target.label]});
+await p.waitForTimeout(1500);await E('reden',()=>{GAME.act();zeig(20);return[GAME.cam.eye,GAME.cam.at,GAME.B.leute.markt&&GAME.B.leute.markt.obj.position.toArray(),GAME.B.leute.markt&&GAME.B.leute.markt.kopfHoehe(),GAME.mode,document.body.innerText.slice(0,400)]});await p.waitForTimeout(800);await E('.',()=>zeig(10));await shot('markt');
+await E('handel',()=>{const b=[...document.querySelectorAll('button')].find(b=>/verkaufen\?/.test(b.textContent));b&&b.click();return!!b});await p.waitForTimeout(3500);await E('.',()=>zeig(6));
+await E('zeigt',()=>{const b=[...document.querySelectorAll('button')].find(b=>/Zeigt her/.test(b.textContent));b&&b.click();return!!b});await p.waitForTimeout(3500);await E('.',()=>zeig(4));
+await E('Panel',()=>[GAME.mode,document.querySelector('#panelIn').innerText.slice(0,300)]);
+await E('kaufe 4 Salz',()=>{for(let i=0;i<4;i++)document.querySelector('#panelIn button[data-w=salz][data-a=k]').click();return[LE.hat('salz'),S().fl,S().h.kr,D.kauf('hall','salz')]});await shot('handel');
+await E('Kohle verkaufen',()=>{LE.gib('kohle',6);const v=D.verkauf('hall','kohle');D.handel('hall');document.querySelector('#panelIn button[data-w=kohle][data-a=a]').click();return[v,LE.hat('kohle'),S().fl,S().h.kr,D.verkauf('hall','kohle'),S().h.beruf||S().h.berufe]});
+await E('Karte',()=>{GAME.closePanel&&GAME.closePanel();document.getElementById('panelX')&&document.getElementById('panelX').click();return GAME.mode});await p.evaluate(()=>{const b=document.getElementById('radarB');b.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true}));b.click()});await p.waitForTimeout(800);await shot('karte');
+console.log('Fehler',errs.slice(0,5));await g.done()})();

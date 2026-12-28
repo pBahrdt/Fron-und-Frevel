@@ -1,0 +1,11 @@
+(async()=>{const g=await require('./shot2')({width:844,height:390},true);const{p,errs}=g;const shot=n=>p.screenshot({path:'/home/claude/test/w_'+n+'.jpg',type:'jpeg',quality:82,timeout:120000});
+await p.waitForFunction(()=>GAME.STADT&&GAME.HOF.tiere().length&&GAME.LEB.rehe.length,null,{timeout:200000});
+await p.evaluate(()=>{GAME.pause(true);GAME.begin();GAME.fresh();window.S=()=>GAME.S;window.sim=s=>{for(let i=0;i<s*20;i++)GAME.sim(.05)};window.zeig=n=>{for(let i=0;i<n;i++)GAME.step(.04)};window.hin=(x,z,yaw,pi=.08,min=720)=>{S().min=min;GAME.STADT.hin(x,z,yaw);GAME.cam.pitch=pi;GAME.cam.snap=true;sim(.4);zeig(2)};window.mem=()=>{const m=GAME.B.r.info.memory;return[m.geometries,m.textures,GAME.B.KT.size,WORLD.boxes.length,WORLD.glow.length]}});
+for(let r=0;r<4;r++)console.log(r,JSON.stringify(await p.evaluate(()=>{const o=[];for(const a of[[58,-300,3],[590,-328,1.9],[-420,-640,-1.5],[5,30,0]]){hin(...a);o.push(mem())}return o})));
+console.log('Bauzeit je Kachel ms',JSON.stringify(await p.evaluate(()=>{const o=[];hin(5,30,0);for(const x of[380,430,470,510,560,600]){const t=performance.now();for(let i=0;i<4;i++){GAME.B.land(x,-330)}o.push(Math.round(performance.now()-t))}return o})));
+const tag=(m,t)=>p.evaluate(([m,t])=>{S().tage=Math.round((Date.UTC(1769,m-1,t)-Date.UTC(1768,9,14))/864e5)+1},[m,t]);
+await tag(1,15);await p.evaluate(()=>{hin(590,-326,1.8,.02);sim(1);zeig(5)});await shot('winterhall');await p.evaluate(()=>{hin(206,-420,3.3);zeig(5)});await shot('winterdenn');
+await tag(3,2);await p.evaluate(()=>{hin(56,-338,.6);sim(2);zeig(6)});await p.waitForTimeout(2500);await p.evaluate(()=>{sim(1);zeig(6)});await shot('markttag');console.log(await p.evaluate(()=>[GAME.STADT.marktTag(),GAME.STADT.kauf('mainhardt','salz')]));
+await tag(6,10);await p.evaluate(()=>{hin(492,-334,.35,.06);sim(1);zeig(5)});await shot('kocher');await p.evaluate(()=>{hin(56,-404,2.7,.1);zeig(5)});await shot('brettach');await p.evaluate(()=>{hin(-340,-634,-1.6,.02);zeig(5)});await shot('oetor');
+await p.evaluate(()=>{hin(40,-322,2.2,.02);zeig(6)});await p.waitForTimeout(2000);await p.evaluate(()=>{const n=GAME.NPCS.vogt;GAME.P.x=n.x+1.6;GAME.P.z=n.z+.6;sim(.3);GAME.talk('vogt');zeig(40)});await shot('vogt');
+console.log('Fehler',errs.slice(0,5));await g.done()})();

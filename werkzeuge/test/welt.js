@@ -1,0 +1,8 @@
+(async()=>{const nur=process.argv.slice(2);const g=await require('./shot2')({width:844,height:390},true);const{p,errs}=g;const shot=n=>p.screenshot({path:'/home/claude/test/w_'+n+'.jpg',type:'jpeg',quality:82,timeout:120000}).catch(()=>console.log('kein Bild',n));
+await p.waitForFunction(()=>GAME.STADT&&GAME.HOF&&GAME.HOF.tiere().length&&GAME.LEB&&GAME.LEB.rehe.length,null,{timeout:200000}).catch(e=>errs.push('hof '+e.message));
+await p.evaluate(()=>{GAME.pause(true);GAME.begin();GAME.fresh();window.S=()=>GAME.S;window.sim=s=>{for(let i=0;i<s*20;i++)GAME.sim(.05)};window.zeig=n=>{for(let i=0;i<(n||14);i++)GAME.step(.04)};window.hin=(x,z,yaw,pi=.08,min=720)=>{S().min=min;GAME.STADT.hin(x,z,yaw);GAME.cam.pitch=pi;GAME.cam.snap=true;sim(.6)}});
+const O={schloss:[56,-326,-1.5],hofS:[39,-331,-1.2],vordorf:[57,-300,2.9],lager:[60,-288,1.5],kastell:[2,-300,-2.2],mhkirche:[61,-336,1.9],
+haal:[519,-318,.6],bruecke:[478,-331,1.57,.1],markt:[590,-328,1.9,.02],treppe:[596,-338,1.57,-.05],rathaus:[600,-344,-1.7,0],oemarkt:[-404,-640,-1.5],oekirche:[-410,-640,-.8,0],oeschloss:[-444,-641,-1.6,0],
+dennhof:[202,-422,3.3],ammert:[-330,-188,.1],wald:[170,-460,1],moench:[288,-140,2.8],weiher:[298,-134,1.0],gails:[72,-486,3.1],neuw:[74,-216,3.4],nacht:[588,-330,1.9,.02,1320]};
+for(const[n,a]of Object.entries(O)){if(nur.length&&!nur.includes(n))continue;const t=Date.now();try{await p.evaluate(a=>{hin(...a);zeig(3)},a);await p.waitForTimeout(2500);console.log(n,JSON.stringify(await p.evaluate(()=>{sim(.5);zeig(6);return[GAME.info().triangles,GAME.STADT.sicht.length]})),Date.now()-t)}catch(e){console.log(n,'FEHLER',e.message.slice(0,500))}await shot(n)}
+console.log('Fehler',errs.slice(0,6));await g.done()})();

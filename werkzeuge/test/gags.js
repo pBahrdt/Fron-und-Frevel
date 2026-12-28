@@ -1,0 +1,8 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:process.argv[2]==='d'?960:390,height:process.argv[2]==='d'?540:800},false);const{p,errs}=t,E=(f,a)=>p.evaluate(f,a);await p.waitForFunction(()=>GAME.SZ&&GAME.KL&&GAME.LEB&&GAME.FROHN&&GAME.B.tiere.length>3,null,{timeout:180000});
+await E(()=>{window.SZECHT=1;GAME.pause(true)});await p.click('[data-m=credits]');await p.click('[data-m=gag]');await p.waitForTimeout(200);await p.screenshot({path:'gfx/me_gags.png'});
+const Z={gag_text:[.9,5,11,14],gag_haas:[4,8,13.5,18],gag_truhe:[3.5,10,13.5,17],gag_huhn:[4,10,14,17],gag_baum:[4,9.3,10.2,13],gag_tuer:[3.5,8.8,12.5,17],gag_schluss:[4,8,12,18]};
+const nur=(process.argv[3]||Object.keys(Z).join()).split(',');
+for(const id of nur){const i=Object.keys(Z).indexOf(id);await E(i=>document.querySelector(`[data-sz="g${i}"]`).click(),i);for(let k=0;k<40&&!await E(()=>GAME.SZ.an);k++)await p.waitForTimeout(150);
+for(let k=0;k<60;k++){if(await E(()=>{GAME.SZ.lauf(.03);return GAME.SZ.t>0}))break;await p.waitForTimeout(150)}await p.waitForTimeout(700);let j=0;for(const s of Z[id]){await E(s=>{while(GAME.SZ.t<s-.5)GAME.SZ.lauf(.05);for(let q=0;q<12;q++)GAME.step(.04)},s);await p.waitForTimeout(120);await E(()=>GAME.step(.001));await p.screenshot({path:`gfx/gg_${id}_${j++}.png`})}
+await E(()=>{for(let k=0;k<300&&GAME.SZ.t<GAME.SZ.t+1&&k<300;k++)GAME.SZ.lauf(.1)});await p.waitForTimeout(1300);await E(()=>GAME.step(.02));console.log(id,await E(()=>JSON.stringify([GAME.mode,GAME.START.sicht,GAME.SZ.an,GAME.P.x|0,document.body.className])))}
+console.log(errs.slice(0,8));await t.done()})()

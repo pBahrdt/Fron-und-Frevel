@@ -1,0 +1,17 @@
+(async()=>{const nur=process.argv.slice(2);const g=await require('./shot2')({width:844,height:390},true);const{p,errs}=g;const shot=n=>p.screenshot({path:'/home/claude/test/n_'+n+'.jpg',type:'jpeg',quality:80,timeout:120000}).catch(()=>console.log('kein Bild',n));
+await p.waitForFunction(()=>GAME.SCHM&&GAME.HOF&&GAME.HOF.tiere().length&&GAME.LEB&&GAME.LEB.rehe.length,null,{timeout:150000}).catch(e=>errs.push('hof '+e.message));
+await p.evaluate(()=>{GAME.pause(true);GAME.begin();GAME.fresh();window.H=GAME.HOF;window.L=GAME.LEB;window.S=()=>GAME.S;window.sim=s=>{for(let i=0;i<s*20;i++)GAME.sim(.05)};window.setz=(x,z,yaw,cy,pitch=.12)=>{GAME.P.x=x;GAME.P.z=z;GAME.P.yaw=yaw;GAME.P.y=WORLD.F(x,z);GAME.cam.yaw=cy===undefined?yaw:cy;GAME.cam.pitch=pitch;GAME.cam.snap=true;GAME.sim(.02)};window.zeig=n=>{for(let i=0;i<(n||14);i++)GAME.step(.04)};
+window.tag=(m,t,j=1769)=>{GAME.S.tage=Math.round((Date.UTC(j,m-1,t)-Date.UTC(1768,9,14))/864e5)+1;GAME.S.min=780};window.feld=(c,fr,ges)=>{const f=GAME.S.h.feld;f.z=c.length>1?c:c.repeat(160);f.frucht=fr||'';f.gesaet=ges||0;}});
+const E=async(n,f,a)=>{if(nur.length&&!nur.includes(n))return;try{console.log(n,'→',JSON.stringify(await p.evaluate(f,a)))}catch(e){console.log(n,'FEHLER',e.message.slice(0,400))}await shot(n)};
+await p.evaluate(()=>{window.M=GAME.SCHM;window.O=WORLD.schmW;window.R=WORLD.SCHMIEDE.rot;window.lo=(x,z,yaw,cy,pi)=>setz(...O(x,z),R+yaw,R+(cy===undefined?yaw:cy),pi)});
+await E('s_strasse',()=>{S().min=720;lo(3,11,3.3,3.35,.1);sim(1);zeig(24);return GAME.info().triangles});
+await E('s_vorn',()=>{lo(1.6,4.4,3.3,3.3,.08);sim(1);zeig(24);return GAME.target&&GAME.target.label});
+await E('s_innen',()=>{lo(-.6,2.2,2.9,3.4,.1);sim(1);zeig(18);return GAME.target&&GAME.target.label});
+await E('s_feuer',()=>{S().q.schmied=2;S().h.schmied.glut=9;L.gib('eisen',9);GAME.keys={};M.anfangen('hufeisen');M.druck(true);sim(3);zeig(8);return M.m});
+await E('s_hieb',()=>{M.druck(false);M.wechsel();sim(1.2);M.m.p=.5;M.schlag();for(let i=0;i<5;i++)GAME.step(.04);return M.m});
+await E('s_form',()=>{M.m.f=.97;M.m.h=.8;sim(1);zeig(4);return M.m.f});
+await p.setViewportSize({width:390,height:780});await E('s_hoch',()=>{M.m.seit=9;zeig(6)});await E('s_hochf',()=>{M.wechsel();zeig(14)});await p.setViewportSize({width:844,height:390});
+await E('s_beschlag',()=>{M.wechsel();const m=M.m;m.f=1;m.guete=6;m.n=6;M.loeschen();L.gib('hufeisen',4);L.gib('naegel');const[x,z]=O(6.2,4);Object.assign(S().h.tiere[0],{x,z});lo(4.6,3.6,2.4);sim(.3);const t=GAME.target&&GAME.target.label;if(/besch/.test(t))GAME.act();return[t,L.hat('hufeisen')]});
+await p.waitForTimeout(900);await E('s_huf2',()=>{sim(1);zeig(12);return[!!L.tat]});
+await E('s_nacht',()=>{let i=0;while(L.tat&&i++<400)GAME.sim(.05);S().min=1290;lo(2.6,7.5,3.4,3.4,.08);sim(1);zeig(24);return S().h.schmied});
+console.log('Fehler',errs);await g.done()})();

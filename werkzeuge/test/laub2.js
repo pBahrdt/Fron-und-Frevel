@@ -1,0 +1,9 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:900,height:500});const{p,errs,shot}=t;const ok=(n,b,x='')=>console.log((b?'ok   ':'FEHL ')+n+' '+JSON.stringify(x));const E=(f,a)=>p.evaluate(f,a),w=ms=>p.waitForTimeout(ms);
+await p.waitForFunction(()=>GAME.STUBE&&GAME.B.NA,null,{timeout:180000});
+await E(async()=>{window.SZECHT=1;const G=GAME;G.begin();G.fresh();G.pause(true);await G.B.NA.lade();G.S.fl=2;G.S.h.kr=0;G.S.min=19*60;G.wetter({wolken:.3,regen:0,nass:0,trueb:0,dunst:.1,drift:0});window.los=n=>{for(let i=0;i<n;i++)G.sim(.033)};window.geh=(x,z)=>{G.B.land(x,z,true);G.P.x=x;G.P.z=z;G.P.y=WORLD.F(x,z);G.cam.snap=true};geh(62,-317);const s=WORLD.LAND.STUBEN.g_mainhardt,q=s.vor(0,-1.6);geh(...q);los(40)});await w(2500);
+/* Laub */
+const l=await E(async()=>{const G=GAME,NA=G.B.NA,o={};const W0=NA.wirbel;for(const [n,x,z,yaw]of[['Hall',582,-318,1.9],['Öhringen',-108,-860,3.1],['Mainhardt',62,-300,0],['Wald',-60,-30,1]]){geh(x,z);G.S.min=700;los(5);let su=0,max=0,ruf=0;NA.wirbel=(a,b,c,d,m)=>{ruf++;max=Math.max(max,m);su+=m;return W0(a,b,c,d,m)};for(let i=0;i<30;i++){G.cam.yaw=yaw;G.keys.w=1;G.keys.shift=1;G.step(.06)}NA.wirbel=W0;o[n]={ruf,max:+max.toFixed(2),boden:G.B.boden(G.P.x,G.P.z)}}
+ let raster=0,mit=0;for(const[cx,cz]of[[590,-325],[-108,-870]])for(let a=-50;a<=50;a+=5)for(let b=-50;b<=50;b+=5){raster++;if(G.B.boden(cx+a,cz+b)[2]>60)mit++}o.raster=[raster,mit];return o});console.log(JSON.stringify(l));
+ok('Kein Laub auf Pflaster',l.Hall.max===0&&l['Öhringen'].max===0);ok('Laub im Wald bleibt',l.Wald.max>.4);
+await E(()=>{geh(582,-318);const G=GAME;G.P.yaw=1.9;for(let i=0;i<18;i++){G.cam.yaw=1.9;const x=G.P.x,z=G.P.z;G.kamFest=[[x+2,G.P.y+.9,z+2],[x,G.P.y+.4,z]];G.step(.05)}});await shot('pflaster');
+console.log(errs.filter(e=>!/ReadPixels/.test(e)).slice(0,6));await t.done()})()

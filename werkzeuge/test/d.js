@@ -1,0 +1,3 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:412,height:760},true);const{p,errs}=t,E=(f,a)=>p.evaluate(f,a);
+await E(()=>{const G=GAME;G.begin();G.fresh();G.pause(true);G.TON.T.modus=9;window.K=G.WERK});await p.waitForFunction(()=>K.bereit,null,{timeout:120000});
+console.log(await E(()=>{const G=GAME,O=K.ORT.wagner,o=[];G.P.x=O.x+3;G.P.z=O.z;G.placeNpcs(true);G.step(.03);K.beginne('wagner',false);for(let i=0;i<60;i++)G.sim(.04);const f=()=>[...G.B.cam.position.toArray(),...G.B.cam.matrixWorld.elements.slice(12,15),...G.cam.eye].map(v=>v.toFixed(1)).join();o.push(f());for(let i=0;i<4;i++){G.step(.02);o.push(f())}return o}));await t.done()})()

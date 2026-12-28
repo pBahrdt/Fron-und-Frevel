@@ -1,0 +1,2 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:500,height:300});const{p,errs}=t;await p.evaluate(()=>{GAME.begin();GAME.fresh();GAME.pause(true);for(let i=0;i<5;i++)GAME.sim(.05)});await p.waitForTimeout(3000);
+console.log(await p.evaluate(()=>{const B=GAME.B;const m=[];for(let i=0;i<4;i++){GAME.step(.033);m.push(B.cam.layers.mask)}const fehlt=[];B.s.traverse(o=>{if(o.isMesh&&o.visible&&!(o.layers.mask&(B.cam.layers.mask|4)))fehlt.push(o.layers.mask)});return JSON.stringify({m,fehlt:fehlt.length,ok:m.every(x=>x&2)&&!fehlt.length})}),errs);await t.done()})()

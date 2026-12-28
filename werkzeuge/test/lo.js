@@ -1,0 +1,1 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:300,height:200},false);console.log(await t.p.evaluate(()=>WORLD.LAND.FLUSS.map(f=>f.n+' '+f.P.filter(p=>p[3]<1).slice(0,14).map(p=>[p[2].toFixed(1),WORLD.H(p[0],p[1]).toFixed(1),p[3].toFixed(1)].join('/')).join(' ')).join('\n')));await t.done()})()

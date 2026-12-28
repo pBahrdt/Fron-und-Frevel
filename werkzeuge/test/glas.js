@@ -1,0 +1,18 @@
+(async()=>{const nur=process.argv.slice(2);const g=await require('./shot2')({width:844,height:390},true);const{p,errs}=g;const shot=n=>p.screenshot({path:'/home/claude/test/n_'+n+'.jpg',type:'jpeg',quality:80,timeout:120000}).catch(()=>console.log('kein Bild',n));
+await p.waitForFunction(()=>GAME.GLAS&&GAME.HOF&&GAME.HOF.tiere().length&&GAME.LEB&&GAME.LEB.rehe.length,null,{timeout:150000}).catch(e=>errs.push('hof '+e.message));
+await p.evaluate(()=>{GAME.pause(true);GAME.begin();GAME.fresh();window.H=GAME.HOF;window.L=GAME.LEB;window.S=()=>GAME.S;window.sim=s=>{for(let i=0;i<s*20;i++)GAME.sim(.05)};window.setz=(x,z,yaw,cy,pitch=.12)=>{GAME.P.x=x;GAME.P.z=z;GAME.P.yaw=yaw;GAME.P.y=WORLD.F(x,z);GAME.cam.yaw=cy===undefined?yaw:cy;GAME.cam.pitch=pitch;GAME.cam.snap=true;GAME.sim(.02)};window.zeig=n=>{for(let i=0;i<(n||14);i++)GAME.step(.04)};
+window.tag=(m,t,j=1769)=>{GAME.S.tage=Math.round((Date.UTC(j,m-1,t)-Date.UTC(1768,9,14))/864e5)+1;GAME.S.min=780};window.feld=(c,fr,ges)=>{const f=GAME.S.h.feld;f.z=c.length>1?c:c.repeat(160);f.frucht=fr||'';f.gesaet=ges||0;}});
+const E=async(n,f,a)=>{if(nur.length&&!nur.includes(n))return;try{console.log(n,'→',JSON.stringify(await p.evaluate(f,a)))}catch(e){console.log(n,'FEHLER',e.message.slice(0,400))}await shot(n)};
+await p.evaluate(()=>{window.G=GAME.GLAS;window.O=WORLD.glasW;window.R=WORLD.GLAS.rot;window.lo=(x,z,yaw,cy,pi)=>setz(...O(x,z),R+yaw,R+(cy===undefined?yaw:cy),pi)});
+await E('g_weg',()=>{S().min=720;setz(48,-47,-.6,-.6,.12);sim(.5);zeig(20);return[GAME.info().triangles,GAME.target&&GAME.target.label]});
+await E('g_aussen',()=>{lo(9,11,3.6,3.7,.1);sim(1);zeig(20);return GAME.info().triangles});
+await E('g_innen',()=>{lo(3.4,4.2,3.9,3.8,.06);sim(1);zeig(24);return[GAME.target&&GAME.target.label,GAME.NPCS.blaeser.x]});
+await E('g_blaeser',()=>{lo(-5.2,.4,1.9,1.9,.06);sim(1);zeig(24);return GAME.target&&GAME.target.label});
+await E('g_sieder',()=>{lo(8.2,4.4,2.7,2.7,.1);sim(1);zeig(24);return GAME.target&&GAME.target.label});
+await E('g_blas',()=>{S().q.glas=2;S().h.glas.posten=4;lo(0,3.1,Math.PI);sim(.3);const t=GAME.target&&GAME.target.label;G.anfangen('flaeschchen');G.m.blas=1;sim(1.7);zeig(6);return[t,G.m]});
+await E('g_warm',()=>{G.m.blas=0;G.m.warm=1;sim(.6);zeig(8);return G.m});
+await p.setViewportSize({width:390,height:780});await E('g_hoch',()=>{G.m.warm=0;G.m.h=.55;G.m.s=.7;G.m.z1=.8;G.m.blas=0;zeig(8)});await p.setViewportSize({width:844,height:390});
+await E('g_nacht',()=>{G.abschlagen();S().h.glas.kiste=[['flasche',1],['becher',1],['flaeschchen',1]];G.neuerStand();S().min=1350;lo(5.5,8.5,3.5,3.5,.08);sim(1);zeig(24)});
+await E('g_regal',()=>{S().min=700;lo(4.4,-1.6,2.9,2.9,.12);sim(.5);zeig(20);return GAME.target&&GAME.target.label});
+await E('g_winter',()=>{tag(1,10);sim(1.2);lo(3.4,4.2,3.9,3.8,.06);sim(.5);zeig(24)});
+console.log('Fehler',errs);await g.done()})();

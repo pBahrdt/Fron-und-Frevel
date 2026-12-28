@@ -1,0 +1,4 @@
+const S=require('./shot2.js');(async()=>{const t=await S({width:760,height:430});const{p,errs}=t;const E=(f,a)=>p.evaluate(f,a);
+await E(()=>{GAME.begin();GAME.fresh();GAME.pause(true);GAME.S.min=500;window.sim=(s,d=.05)=>{for(let i=0;i<s/d;i++)GAME.sim(d)}});await p.waitForFunction(()=>GAME.POST&&GAME.POST.wagen,null,{timeout:60000});
+console.log(JSON.stringify(await E(()=>{const G=GAME,T=G.POST,q=T.PLAN[0][3];G.S.min=q.an+1;const o=T.ORT[3],[x,z]=T.punkt(o.s);G.B.land(x,z,true);G.P.x=x-3;G.P.z=z+2.6;G.P.y=WORLD.F(G.P.x,G.P.z);G.P.yaw=G.cam.yaw=Math.atan2(3,-2.6);G.cam.snap=true;G.placeNpcs(true);sim(1.5);const L=[];T.ziele((...a)=>L.push(a.slice(0,4)));const w=T.wagen.position;return{P:[G.P.x,G.P.z],w:[w.x,w.z],d:Math.hypot(w.x-G.P.x,w.z-G.P.z),L,t:G.target&&G.target.label,m:G.mode,z:T.z}})));
+console.log(errs.join());await t.done()})()

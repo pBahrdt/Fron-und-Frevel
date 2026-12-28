@@ -1,0 +1,16 @@
+(async()=>{const g=await require('../shot2')({width:844,height:390},true);const{p,errs}=g;p.on('console',m=>{const t=m.text();if(/THREE|Shader|ERROR/i.test(t)&&errs.length<9)errs.push(t.slice(0,1800))});const shot=n=>p.screenshot({path:'/home/claude/test/w_'+n+'.jpg',type:'jpeg',quality:88,timeout:120000}).catch(()=>console.log('kein Bild',n));
+await p.waitForFunction(()=>GAME.GRAB&&GAME.HOF.tiere().length&&GAME.LEB.rehe.length,null,{timeout:240000});
+const E=async(n,f,a)=>{try{console.log(n,JSON.stringify(await p.evaluate(f,a)))}catch(e){console.log(n,'FEHLER',e.message.slice(0,700))}};
+await p.evaluate(()=>{GAME.pause(true);GAME.begin();GAME.fresh();GAME.wetter({wolken:.32,regen:0,nass:0,trueb:0,dunst:.12,drift:1});window.S=()=>GAME.S;window.R=GAME.GRAB;window.P=GAME.P;window.L=GAME.LEB;S().min=780;window.sim=s=>{for(let i=0;i<s*20;i++)GAME.sim(.05)};window.zeig=n=>{for(let i=0;i<n;i++)GAME.step(.04)};window.tu=()=>{sim(.05);const a=GAME.target?GAME.target.label:'Hand';GAME.target?GAME.act():GAME.HAND.nutze();P.st=100;L.gib('scheit',2,1);GAME.GRAB.bruch=0;let n=0;while(L.tat&&n++<400)GAME.sim(.05);return a};window.geh=(yaw,s)=>{GAME.cam.yaw=yaw;GAME.keys.w=1;sim(s);GAME.keys.w=0;sim(.2);return[P.x,P.y,P.z,WORLD.H(P.x,P.z)-P.y].map(v=>+v.toFixed(2))};const st=document.createElement('style');st.textContent='#pad,#menu,#top,#toasts,#place{display:none!important}';document.head.append(st)});
+await E('Schaufel',()=>{GAME.STADT.hin(8.2,31.4,.6);sim(.4);return[tu(),L.hat('schaufel'),S().h.grab.an]});
+await E('Ader',()=>{const l=[];for(let i=-5;i<5;i++)for(let j=-5;j<5;j++){const a=R.ader(i,j);if(a)l.push([Math.hypot(a.x-10,a.z-30),a])}l.sort((a,b)=>a[0]-b[0]);window.A=l.map(q=>q[1]);return[l.length,A.slice(0,3)]});
+await E('hin',()=>{const a=A[1];window.a=a;GAME.STADT.hin(a.x-.2,a.z-1.7,0);sim(.6);zeig(3);return[tu(),S().f.glanz,GAME.target&&GAME.target.label]});await shot('ader');
+await E('Loch',()=>{const o=[];GAME.cam.pitch=.8;for(let i=0;i<5;i++){o.push(tu());sim(.3);o.push(+R.tiefe().toFixed(2))}return[o,S().h.grab.e.length,R.netz.geometry.index.count/3]});
+await p.waitForTimeout(500);await E('Bild',()=>{GAME.cam.pitch=.75;GAME.cam.snap=true;sim(.2);zeig(5);return GAME.info().triangles});await shot('loch1');
+await E('raus',()=>{GAME.cam.pitch=-.3;const o=[];for(let i=0;i<14&&R.tiefe()>.3;i++){o.push(tu());geh(GAME.cam.yaw,.7);o.push(+R.tiefe().toFixed(2))}return o});
+await E('Blick aufs Loch',()=>{const q=geh(GAME.cam.yaw,1.2);GAME.cam.yaw+=3.1;GAME.cam.pitch=.42;GAME.cam.snap=true;P.yaw=GAME.cam.yaw;sim(.2);zeig(6);return q});await shot('loch2');
+await E('Stollen',()=>{const o=[];GAME.cam.pitch=.35;const y=GAME.cam.yaw;for(let i=0;i<13;i++){tu();const q=geh(y,.75);o.push(q[3])}GAME.cam.pitch=.05;for(let i=0;i<8;i++){tu();o.push(geh(y,.75)[3])}return[o,R.dunkel,L.hat('silbererz'),S().h.grab.e.length]});
+await E('B',()=>{P.lamp=true;GAME.cam.snap=true;sim(1);zeig(8);return[GAME.cam.d,GAME.info().triangles]});await shot('stollen1');
+await E('Rueck',()=>{GAME.cam.yaw+=3.14;P.yaw=GAME.cam.yaw;GAME.cam.snap=true;sim(.4);zeig(8);return R.dunkel});await shot('stollen2');
+await E('Zeit',()=>{const t=performance.now();for(let i=0;i<5;i++)R.fenster(true);return Math.round((performance.now()-t)/5)+' ms'});
+console.log('Fehler',errs.filter(e=>!/ReadPix/.test(e)).slice(0,4));await g.done()})();
