@@ -2,6 +2,10 @@
 
 # Fron & Frevel: Der Preis des Schweigens
 
+### [▶ Jetzt im Browser spielen](https://pbahrdt.github.io/Fron-und-Frevel/)
+
+Kostenlos, ohne Anmeldung, am Rechner und am Handy. **Ab 12 Jahren:** Gewalt, bedrückende Themen, Alkohol, Würfelspiel ohne echtes Geld.
+
 **Mainhardter Wald, Herbst 1768. Die Räuber sind keine Fremden. Es sind deine Nachbarn.**
 
 Heute Nacht wurde im Hohlweg ein Händler ausgeraubt. Auf seinem Wagen lag auch die Truhe einer Witwe, und in der Truhe alles, was sie noch hatte.
@@ -25,6 +29,19 @@ Die Räuber vom Mainhardter Wald hat es gegeben. Im Mai 1768 überfielen sie an 
 Fünf Jahre lang erlebst du mit, wie dieses Schweigen reißt. Jakob ist erfunden, ebenso Anna und viele andere. Doch er geht durch eine Welt, die es gab, und begegnet Menschen, deren Namen in den Akten stehen. Im Spiel kannst du jederzeit nachlesen, was belegt ist, was rekonstruiert und was erfunden.
 
 Keine Magie. Keine Drachen. Kein Auserwählter. Nur Hunger, Obrigkeit und die Frage, wem du morgen noch in die Augen sehen kannst.
+
+---
+
+## Wer hier zu Hause ist, wird stutzen
+
+Die Orte gibt es, aber das Spiel hat sie vereinfacht und zusammengerückt. Aus Kilometern wurden Minuten, und zwei Orte stehen für die Geschichte an einer anderen Stelle:
+
+- **Der Gögelhof** liegt in Wirklichkeit bei Ammertsweiler. Im Spiel ist er der Nachbar des Waspenhofs südlich von Mainhardt.
+- **Das Neuwirtshaus** liegt in Wirklichkeit an der Hauptstraße zwischen Mainhardt und Öhringen. Im Spiel steht es zwischen Waspenhof und Mainhardt.
+
+![Zwei Karten nebeneinander: links die wirkliche Lage der Orte, rechts die Lage im Spiel. Gögelhof und Neuwirtshaus sind rot markiert, weil sie versetzt wurden](bilder/karte_orte.png)
+
+Auch Häuser, Wege und Höfe sind frei gestaltet. Die Menschen auf den Höfen sind erfunden, sofern das Archiv im Spiel nichts anderes sagt.
 
 ---
 
@@ -60,19 +77,9 @@ Die Leute stehen auf, arbeiten, essen, gehen ins Wirtshaus und nach Hause. Sie r
 
 ## Jetzt spielen
 
-Kostenlos, ohne Anmeldung und ohne Werbung. Du brauchst nur einen aktuellen Browser, am Rechner oder am Handy.
+**[▶ Das Spiel starten](https://pbahrdt.github.io/Fron-und-Frevel/)**
 
-1. Oben auf den grünen Knopf **Code** klicken, dann auf **Download ZIP**, und die Datei entpacken.
-2. Im entpackten Ordner ein Terminal öffnen und starten (dafür wird [Python](https://www.python.org/downloads/) gebraucht):
-
-   ```sh
-   python3 -m http.server 8000
-   ```
-
-   Unter Windows heißt der Befehl `py -m http.server 8000`.
-3. Im Browser <http://localhost:8000> öffnen.
-
-Ein Doppelklick auf `index.html` genügt nicht, weil Browser das Nachladen von Dateien so sperren. Das Spiel selbst liegt im Ordner [`der preis des Schweigens - Mainhardt 1768`](<der preis des Schweigens - Mainhardt 1768/>).
+Du brauchst nur einen aktuellen Browser. Der erste Start dauert etwas, denn der Wald muss erst wachsen. Nimm am Handy am besten WLAN. Ruckelt es, stell unter **Optionen** die Grafik auf „Sparsam“.
 
 | Rechner | | Handy | |
 |---|---|---|---|
@@ -82,9 +89,20 @@ Ein Doppelklick auf `index.html` genügt nicht, weil Browser das Nachladen von D
 | M, I, J | Karte, Beutel, Archiv | Runde Karte | große Karte |
 | V | Vollbild | Symbol im Hauptmenü | Vollbild |
 
-Der erste Start dauert etwas, denn der Wald muss erst wachsen. Ruckelt es, stell unter **Optionen** die Grafik auf „Sparsam“.
+<details>
+<summary>Lieber herunterladen und auf dem eigenen Rechner starten</summary>
 
-**Gut zu wissen:** Das Spiel erzählt von Armut, Gewalt, Verhör und Hinrichtung. Folter wird nicht gezeigt. Es setzt keine Cookies, sendet nichts und lädt nichts von fremden Servern. Dein Spielstand bleibt in deinem Browser.
+1. Oben auf den grünen Knopf **Code** klicken, dann auf **Download ZIP**, und die Datei entpacken.
+2. Im entpackten Ordner ein Terminal öffnen und `python3 -m http.server 8000` starten, unter Windows `py -m http.server 8000`. Dafür wird [Python](https://www.python.org/downloads/) gebraucht.
+3. Im Browser <http://localhost:8000> öffnen.
+
+Ein Doppelklick auf `index.html` genügt nicht, weil Browser das Nachladen von Dateien so sperren. Das Spiel selbst liegt im Ordner [`der preis des Schweigens - Mainhardt 1768`](<der preis des Schweigens - Mainhardt 1768/>).
+
+</details>
+
+**Altersangabe:** ab 12 Jahren. Das ist unsere eigene Einstufung, keine Prüfung durch die USK. Das Spiel erzählt von Armut, Raub, Verhör und Hinrichtung. Es gibt Zweikämpfe, Jagd und Schlachten, Wirtshäuser mit Bier und Wein und ein Würfelspiel um Spielgeld. Folter und Hinrichtungen werden nicht gezeigt.
+
+**Datenschutz:** Das Spiel setzt keine Cookies, sendet nichts und lädt nichts von fremden Servern. Dein Spielstand bleibt in deinem Browser.
 
 ## Erzähl uns, wie es dir ergangen ist
 
