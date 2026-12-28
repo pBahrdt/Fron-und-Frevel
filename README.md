@@ -109,6 +109,24 @@ Das Spiel wird weiter gebaut, und Betatester helfen dabei am meisten. Wo bist du
 
 ---
 
+## Wie dieses Spiel entstand
+
+Kein Studio, kein Team, keine monatelange Entwicklung. Dieses Spiel ist im Gespräch entstanden: Patrick Bahrdt beschrieb, was er sehen, spielen und erzählen wollte, und Claude, eine KI von Anthropic, baute es. Dann wurde gespielt, kritisiert und verbessert, immer wieder.
+
+| | |
+|---|---|
+| Vom ersten Gespräch bis zur Veröffentlichung | knapp fünf Tage, 24. bis 28. Dezember 2026 |
+| Prompts | rund 70 |
+| Arbeitszeit der KI | geschätzt 50 bis 60 Stunden |
+| Spielversionen | mehr als 60 |
+| Testbilder | rund 1.760 |
+
+Manche dieser Prompts waren ein ganzes Spielkonzept, andere ein einziger Satz: „Warum sieht die Wiese aus wie Kreuze?“ Oder der Hinweis, dass der Imker aus Versehen mit dem Rohr des Glasbläsers raucht.
+
+Die Zahlen stammen aus Dateizeiten, Versionsständen und Mitschrift, die Arbeitszeit ist eine Schätzung.
+
+---
+
 ## Technik und Lizenz
 
 Das Spiel läuft mit three.js direkt im Browser, ohne Installation und ohne Bauschritt.
