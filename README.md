@@ -125,3 +125,11 @@ Copyright (C) 2026 Patrick Bahrdt. Idee, Spielentwurf und Leitung: Patrick Bahrd
 Freie Software unter der **GNU General Public License, Version 3** (`GPL-3.0-only`), siehe [`LICENSE`](LICENSE), ohne jede Gewährleistung. Du darfst das Spiel weitergeben und verändern, wenn es unter derselben Lizenz bleibt. Das gilt für alles, was für dieses Spiel entstanden ist. Fremde Werke (three.js, Microsoft Rocketbox, Poly Haven, ambientCG, OpenGameArt, Kitten TTS, Schriften Grenze) behalten ihre eigene Lizenz: [Liste und Wortlaut](<der preis des Schweigens - Mainhardt 1768/lizenzen.txt>). Rechte an Name und Titel „Fron & Frevel“ werden nicht eingeräumt (Abschnitt 7 e der Lizenz).
 
 Beiträge am Programm bitte erst nach Absprache, damit die Rechte am ganzen Spiel geklärt bleiben.
+
+## Impressum
+
+Patrick Bahrdt<br>
+Dr.-Simon-Weg 9<br>
+74535 Mainhardt
+
+Im Spiel steht das Impressum im Startbild unten rechts. Wer das Spiel selbst ins Netz stellt, ersetzt es dort (in `index.html`) durch die eigenen Angaben.
