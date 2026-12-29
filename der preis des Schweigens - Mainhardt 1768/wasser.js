@@ -28,7 +28,7 @@ export function wasser(r,touch,{zeit,uS,uR,spU,SPIEGEL,O}){
    for(let i=0;i<MAXQ;i++){const w=warte.shift(),q=sim.uniforms.q.value[i];w?q.set((w[0]-ox)/L,(w[1]-oz)/L,w[2]/L,w[3]):q.set(0,0,-1,0)}
    sim.uniforms.t.value=rt[ist].texture;sim.uniforms.v.value.set(vx,vz);vx=vz=0;ist=1-ist;r.setRenderTarget(rt[ist]);r.render(sz,sc);n++}acc=Math.max(0,acc);r.setRenderTarget(alt);r.autoClear=af;uW.tW.value=rt[ist].texture;uW.oW.value.set(ox,oz,L,Math.min(1,an))}
 
- const bauM=FEIN=>{const m=new T.MeshStandardMaterial({color:0x0c0f0a,roughness:.08,metalness:0,envMapIntensity:0,transparent:true,side:T.DoubleSide});m.depthWrite=false;
+ const bauM=FEIN=>{const m=new T.MeshStandardMaterial({color:0x0c0f0a,roughness:.08,metalness:0,envMapIntensity:0,transparent:true,forceSinglePass:true,side:T.DoubleSide});m.depthWrite=false;
  m.onBeforeCompile=h=>{Object.assign(h.uniforms,{zeit,uS,uRe:uR,...uW});spU(h);
   h.vertexShader=h.vertexShader.replace('#include <common>','#include <common>\nattribute vec4 fl;varying vec3 vW;varying vec4 vFl;'+(FEIN?'uniform sampler2D tW;uniform vec4 oW,uF;':'')).replace('#include <begin_vertex>','#include <begin_vertex>\n'+(FEIN?'{float d=distance(position.xz,uF.xy);if(oW.w>0.)transformed.y+=textureLod(tW,(position.xz-oW.xy)/oW.z,0.).r*.62*smoothstep(uF.z,uF.z-1.1,d)*oW.w;}':'')+'vW=transformed;vFl=fl;');
   h.fragmentShader=h.fragmentShader.replace('#include <common>',`#include <common>

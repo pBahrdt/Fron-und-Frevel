@@ -16,7 +16,7 @@ const ho = (n = '') => K.HOF.rang('glas'+n);
 let m = null, bereit = false, ladung = null, klang = 0;
 
 /* ---------- Glas sichtbar machen ---------- */
-const gruen = (o = .62) => new T3.MeshStandardMaterial({ color: 0x7fa389, roughness: .07, metalness: 0, transparent: true, opacity: o, envMapIntensity: 1.6, side: T3.DoubleSide, depthWrite: false });
+const gruen = (o = .62) => new T3.MeshStandardMaterial({ color: 0x7fa389, roughness: .07, metalness: 0, transparent: true, opacity: o, envMapIntensity: 1.6, side: T3.DoubleSide, depthWrite: false, forceSinglePass: true });
 const lathe = p => new T3.LatheGeometry(p.map(([r, y]) => new T3.Vector2(r, y)), 20), FORM = {
   flaeschchen: lathe([[0,.006],[.036,0],[.042,.012],[.040,.055],[.030,.075],[.012,.088],[.011,.112],[.019,.118],[.017,.122]]), flasche: lathe([[0,.03],[.045,.004],[.056,.012],[.060,.10],[.054,.15],[.026,.185],[.015,.21],[.014,.265],[.021,.27],[.020,.282]]),
   becher: lathe([[0,.012],[.034,0],[.038,.012],[.036,.03],[.044,.13],[.043,.13],[.034,.035],[0,.03]]), scheibe: lathe([[0,.016],[.012,.012],[.022,.004],[.085,.0],[.094,.004],[.096,.0]]) };

@@ -113,14 +113,18 @@ export function optik(r,s,cam,touch,zeit){
   #ifdef VOL
   float v=upV(z),re=max(0.,(1.-tr)-(1.-exp(-tau(cW[3].xyz,w,min(L,85.)))));vec3 so=sc*(1.-trueb*.85)*ph*(v+re*.75)*neb2.x;
   #else
-  vec3 so=sc*(1.-trueb*.85)*ph*(1.-tr)*.6*neb2.x;
+  vec3 so=sc*(1.-trueb*.85)*ph*(1.-tr)*.32*neb2.x;
   #endif
   float ik=1.-innen;c=c*mix(1.,tr,ik)+(fg*(1.-tr)+so)*ik;if(innen>0.)c+=so*innen*.6;
   c+=(texture2D(tG,q).rgb-c*.0)*gl;c*=bel;
   float lu=dot(c,vec3(.2126,.7152,.0722));c*=mix(schatt,hell,smoothstep(.02,.55,lu));vec2 vq=(q-.5)*vec2(1.,.9);c*=1.-dot(vq,vq)*.46;
   c=agx(c);c=mix(c*12.92,1.055*pow(max(c,0.),vec3(1./2.4))-.055,step(.0031308,c));float ko=fract(sin(dot(gl_FragCoord.xy+fract(zt)*61.,vec2(12.9898,78.233)))*43758.5)-.5;c+=ko*(.011*(1.-dot(c,vec3(.33)))+.006);gl_FragColor=vec4(c,1.);}`,eu,{AO:1,VOL:1,TIEFE:1});
- function gross(w,h){if(w===W&&h===Hh&&haupt)return;W=w;Hh=h;for(const t of[haupt,lin,ao,aoB,vol,volB,O.halb,...bl])t&&t.dispose();const ms=touch?4:4;haupt=RT(w,h,{depthBuffer:true,samples:ms});haupt.depthTexture=new T.DepthTexture(w,h,T.UnsignedIntType);const a=w>>1,b=h>>1,c=w>>2,d=h>>2;lin=RT(a,b,{minFilter:T.NearestFilter,magFilter:T.NearestFilter});ao=RT(a,b);aoB=RT(a,b);vol=RT(c,d);volB=RT(c,d);O.halb=RT(a,b);bl=[];let x=a,y=b;for(let i=0;i<6;i++){x=Math.max(2,x>>1);y=Math.max(2,y>>1);bl.push(RT(x,y),RT(x,y))}O.vor.da.value=0}
- O.stufen=n=>{O.stufe=O.hdr?n:0;for(const[k,j]of[['AO',n>=2],['VOL',n>=2],['TIEFE',n>=2]]){if(j)endM.defines[k]=1;else delete endM.defines[k]}endM.needsUpdate=true;O.vor.da.value=0};O.stufen(O.stufe);
+ function gross(w,h){if(w===W&&h===Hh&&haupt)return;W=w;Hh=h;for(const t of[haupt,lin,ao,aoB,vol,volB,O.halb,...bl])t&&t.dispose();const ms=MS;haupt=RT(w,h,{depthBuffer:true,samples:ms});haupt.depthTexture=new T.DepthTexture(w,h,T.UnsignedIntType);const a=w>>1,b=h>>1,c=w>>2,d=h>>2;lin=RT(a,b,{minFilter:T.NearestFilter,magFilter:T.NearestFilter});ao=RT(a,b);aoB=RT(a,b);vol=RT(c,d);volB=RT(c,d);O.halb=RT(a,b);bl=[];let x=a,y=b;for(let i=0;i<6;i++){x=Math.max(2,x>>1);y=Math.max(2,y>>1);bl.push(RT(x,y),RT(x,y))}O.vor.da.value=0}
+ let MS=4;O.kanten=n=>{n=Math.min(n,r.capabilities.maxSamples||4);if(n!==MS){MS=n;W=0}};
+ /* kleines Ziel gleicher Bauart, nur zum Vorwaermen */
+ O.klein=()=>RT(8,8,{depthBuffer:true,samples:MS});
+ /* 1 ohne Zusatz, 2 mit Eckenschatten, 3 dazu Lichtschaechte und Tiefenschaerfe */
+ O.stufen=n=>{O.stufe=O.hdr?n:0;for(const[k,j]of[['AO',n>=2],['VOL',n>=3],['TIEFE',n>=3]]){if(j)endM.defines[k]=1;else delete endM.defines[k]}endM.needsUpdate=true;O.vor.da.value=0};O.stufen(O.stufe);
  /** o: {bel, nebel:[dichte,hoehe,boden,grund], sonne: Licht der fernen Stufe, scharf:[von,bis,staerke], innen, grade:{schatt,hell,saett,kont}} */
  const db=new V2();let fr=0;O.bild=o=>{
   if(!O.stufe){cam.layers.enable(2);r.setRenderTarget(null);r.render(s,cam);return}
@@ -130,7 +134,7 @@ export function optik(r,s,cam,touch,zeit){
   /* Zweiter Durchgang: Wasser und Teilchen sehen Farbe und Tiefe des eben gezeichneten Bilds */
   {halbM.uniforms.t.value=haupt.texture;zu(halbM,O.halb);const v=O.vor;v.tF.value=O.halb.texture;v.tT.value=lin.texture;v.vp.value.multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse);v.vm.value.copy(cam.matrixWorldInverse);v.da.value=1;const a=r.autoClear,n=r.shadowMap.needsUpdate,au=s.matrixWorldAutoUpdate;r.autoClear=false;r.shadowMap.needsUpdate=false;s.matrixWorldAutoUpdate=false;const lm=cam.layers.mask;cam.layers.set(2);r.setRenderTarget(haupt);r.render(s,cam);cam.layers.mask=lm;r.autoClear=a;s.matrixWorldAutoUpdate=au;O.zahl.triangles+=r.info.render.triangles;O.zahl.calls+=r.info.render.calls}
   if(O.stufe>=2){aoM.uniforms.fr.value=0;zu(aoM,ao);weichM.uniforms.t.value=ao.texture;weichM.uniforms.d.value.set(1/(W>>1),0);zu(weichM,aoB);weichM.uniforms.t.value=aoB.texture;weichM.uniforms.d.value.set(0,1/(Hh>>1));zu(weichM,ao);
-   const L=o.sonne.shadow;if(L.map){volM.uniforms.sK.value=L.map.depthTexture;volM.uniforms.sM.value.copy(L.matrix);zu(volM,vol);weichM.uniforms.t.value=vol.texture;weichM.uniforms.d.value.set(1/(W>>2),0);zu(weichM,volB);weichM.uniforms.t.value=volB.texture;weichM.uniforms.d.value.set(0,1/(Hh>>2));zu(weichM,vol)}}
+   const L=o.sonne.shadow;if(L.map&&O.stufe>=3){volM.uniforms.sK.value=L.map.depthTexture;volM.uniforms.sM.value.copy(L.matrix);zu(volM,vol);weichM.uniforms.t.value=vol.texture;weichM.uniforms.d.value.set(1/(W>>2),0);zu(weichM,volB);weichM.uniforms.t.value=volB.texture;weichM.uniforms.d.value.set(0,1/(Hh>>2));zu(weichM,vol)}}
   halbM.uniforms.t.value=haupt.texture;zu(halbM,O.halb);
   let q=O.halb;for(let i=0;i<6;i++){abM.uniforms.t.value=q.texture;abM.uniforms.d.value.set(1/q.width,1/q.height);abM.uniforms.sw.value=i?0:.55/o.bel;zu(abM,bl[i*2]);q=bl[i*2]}
   for(let i=4;i>=0;i--){aufM.uniforms.t.value=q.texture;aufM.uniforms.u.value=bl[i*2].texture;aufM.uniforms.d.value.set(1/q.width,1/q.height);zu(aufM,bl[i*2+1]);q=bl[i*2+1]}

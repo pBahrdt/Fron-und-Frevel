@@ -9,7 +9,7 @@ der preis des Schweigens - Mainhardt 1768/akt5.js,29301,ba838a87a90f3fd08bbf46e0
 der preis des Schweigens - Mainhardt 1768/anstoss.js,6349,0c41827aa39387ee3c817cfdeb492c293e4f83d94861e9d5a2e6966fed38cfad,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/bauen.js,68796,2b87de773001ae70088c70fd9de84ea4ec72a8bead9b1c403cc9411baa4fd1ac,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/berufe.js,37159,1d2c63ad0e6a2cbfb99734abfb4f5702df281c67f316f8773b5422b35bc41b18,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/bild.js,70180,4a593675107395b8570b2b249be417e45bdef8d8fd9fcb4f2e1d24e5052488f4,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/bild.js,77777,80d83ec2295c4ee9acd18ae92809fc7231e5f19ce40ff4a60ca8d49884467891,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/bilder.webp,427090,41d9c5dc7582c216845e15373002c79637962b73aee78cdddd5a5de281326998,eigen,,GPL-3.0-only,Symbole aus dem Spiel aufgenommen oder selbst gezeichnet
 der preis des Schweigens - Mainhardt 1768/brand.js,29433,d53e38d3a289160085982b41125ad124d6ce4bcc5a41674ea4b21d6bffbbf3b2,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/brandtext.js,10390,b0e4b60a6f28a0426db623871d8f316dbd4d68ae3a5423a6441c5e15d7559ea9,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
@@ -17,7 +17,7 @@ der preis des Schweigens - Mainhardt 1768/daten.js,455,8f8f29f0efaeb5f1c532e18d9
 der preis des Schweigens - Mainhardt 1768/dinge3d.js,58213,f1e9b144a08d620e9020ed9ab7023cbc9779adce41c3176b9b44411e0cb415c3,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/faellen.js,8207,6e84ac4f6789cd43f4908263bf9bf65c3285d0c57b56137a521a5b9d107c26c2,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/fang.js,29597,f2118def01f543b339087d6b30e36f125f866eccc7c45f9e50d5758107a641d9,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/fauna.js,46982,eb18fdee6878f2b1a77c5c45b8fdd1f5b7d154780ed55e59ccf304e544992243,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/fauna.js,47186,f376718904ea953d375b8787dfe9b66e28b01a15c3cab67965afaa71509ed708,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/fauna/kleines.json,1222351,33822d3227d67e169bb524e92d1ef4f4d40a40312882afe0fb6f812a991ed322,eigen,,GPL-3.0-only,eigene Modelle (Hirsch und Rottier werden erst im Spiel aus dem Rocketbox-Reh geformt)
 der preis des Schweigens - Mainhardt 1768/fauna/saeuger.json,2549982,8ed0c3015c3a679ad27c0a48ba2bdab3380af7e4296e9a694637e23f47fb8bdf,eigen,,GPL-3.0-only,eigene Modelle (Hirsch und Rottier werden erst im Spiel aus dem Rocketbox-Reh geformt)
 der preis des Schweigens - Mainhardt 1768/fauna/voegel.json,2032872,f6c262136370d79a2aa5e071a9926de8aacbd0221d0f11db04821682f11d2eda,eigen,,GPL-3.0-only,eigene Modelle (Hirsch und Rottier werden erst im Spiel aus dem Rocketbox-Reh geformt)
@@ -29,8 +29,9 @@ der preis des Schweigens - Mainhardt 1768/geburt.js,17818,71cdf0ebc846f5d01843cd
 der preis des Schweigens - Mainhardt 1768/geo.js,10009,8e1565360c3e6a30db9276a226525690fc4482135dd77c96989aef3ec7eb8afb,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/geste.js,5531,9842b0436c9f1dbce714b8e6f3750b6c63ea373fe8375b2002413f52791d8877,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/gewerbe.js,20721,1afaabfc0c7895ad378cfcf63504c2f3447b18e7b1113b8661924c7fe11ed18f,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/glas.js,19838,534a7f88b0246f2cdcf908484f13d9214fb193ffb97bed716ce97c7e2e8afbef,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/graben.js,30201,d64dc0b101349dd29eebe49d83ef3b2737cf3f9dbd52633253b4d31e02fff5a2,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/glas.js,19861,025684565ebc47c0200cdaac5752531466b75f1184ae8b1279f0b2b9be445c2f,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/graben.js,30210,6f7aaf2b3fd786a98041fc5eb61f3d9a97ad0fbd61de6dff9f0bb494cfbfe04e,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/grafik.js,7495,2e91dab78438abee9a9c9d6024afec34c1feeaa2ae1b600c2807aa2ef36a0f0c,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/gut.js,42123,b69adfa6a18e1aca43fcf340f4097982dae5884d4506a5670ae8736a02484c19,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/hand.js,11189,af67cef4f07669b35df0e78be683e240a159ca743f5ab7ab37308ac95a95db46,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/haupt.js,26130,07e1e411a0338781bdc55d38ea4fe0df6b07ccb7803b52d98b02cae7076896bb,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
@@ -42,15 +43,15 @@ der preis des Schweigens - Mainhardt 1768/herde.js,12091,923aac1af07d26937c385c6
 der preis des Schweigens - Mainhardt 1768/hof.js,57879,e2421fcc0991ec27464053fd16c2f45afc5e7047f67ffded133d00c9a087b2ed,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/hund.js,14181,c00344ae92ed01af6eb961c8ca5084d7b3d2d0a803988e623797a871f79477c0,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/immen.js,27989,e5b1e0537d6b396694c25536d5c41812c3ccc142b27f632f69de2fe26884544d,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/index.html,48322,68a622d218f0fc146b32a2208ca9f222da1ea89d3e56f8977df1a7cdc681bf99,eigen,,GPL-3.0-only,eigene Seite
+der preis des Schweigens - Mainhardt 1768/index.html,48895,ce2ab7ada7b0f9cffdb25c221cf40652f72d7d19b63f1345f44da3f27a6bef9d,eigen,,GPL-3.0-only,eigene Seite
 der preis des Schweigens - Mainhardt 1768/intro.js,15314,3bd48804102ce56c36ce0c0ac1f13cbc66c75fdeecca776ccfc1ebed76be18a8,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/kerker.js,3973,287fa9cc6ffd0ab5aaf43e87282fed3caf83ae998cd744f86cba9d36b283ee4c,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/kleider.js,19547,39949148794688206b66fa30fde965aacdc27857b2a02e001c11c20fc0b1937a,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/knecht.js,14800,1c61b5d8753d5447ab9aaf189b22b1eb5be6c02c0e6258799b591387b1c2cb35,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/knechttext.js,9721,7d792f0330e830ba320e5299fd40d3cf4a32bb428066422d51074d072968d236,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/koehler.js,39875,2ae909737a66d355f23c15c0c8a2d44b0ffae34acd230ec2acf3304d11e844f4,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/koehler.js,39898,3ca740477ff08ddf4f3bf6a80a5bf8ebfa84ecc0f78e0663b6229737f3992aab,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/laeden.js,6108,babde5680aceb816a005b64bda2be1eca8898edb3086d0c0459a570699dcaae0,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/land.js,84558,8544f01ac91eb1d64374d2f58c27d77ba5378ff56df399548f759a3435e4f039,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/land.js,86444,d00e291317e15955b7e093f1ebe1a51359c65bb265e0465946c63842fd63fbfe,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/landturm.js,4615,bf9f94b9ce0399bb18a00bbb55a63da1ef0412bfa7b1ec9d79626639b770c73b,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/leben.js,64794,be618798f4cde5b533c2ad33d4a9afe0077dea0a3d3686d0bc7ef3bc601da10a,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/lehre.js,30181,61eb1c56889fa72ee5f70501d500747a40b9d9eafb09d0fab669459e65ca73d6,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
@@ -246,12 +247,12 @@ der preis des Schweigens - Mainhardt 1768/leute/ziege.jpg,147324,af6217e765bebf0
 der preis des Schweigens - Mainhardt 1768/lib/three.core.js,1500994,d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7,fremd,three,MIT,"unverändert, bytegleich mit dem Original"
 der preis des Schweigens - Mainhardt 1768/lib/three.module.js,675006,39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d,fremd,three,MIT,"unverändert, bytegleich mit dem Original"
 der preis des Schweigens - Mainhardt 1768/lizenzen.txt,10996,7dce4293a35a28c55ae2d221f96c8a0a3e90bedb877d968b3ebe936fa8a85eb5,eigen,,GPL-3.0-only,Lizenzhinweise
-der preis des Schweigens - Mainhardt 1768/menge.js,9093,28d8c3bbb0cbca781a3ca4916023f62fd4a3dbbedd10bbe65a61e2b1cdc9c43b,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/menge.js,9133,f3559ebf1e8819dae55be5b224f51312ef6fa7dbae8fecba26919e5d4f01fb49,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/mh.js,45819,e9b8bef8bd1cda5c4406ec918691b4b9a1f4e15315808ebdabd45a9128948cc3,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/mini.js,11458,18297e0274ba58d3d495efeb4c65204e6b6594ebde9f3ad23798fda0ced2803b,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/mueller.js,31001,796ca0860e40acd51b15cbcb94e7cc6f386f9916b85128fe6f9b3f680ad00415,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/nass.js,18326,1df9185606534683b0dd0bc04a0d1034a0bd25c8d40ba42dab3ea7b00134f745,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/natur.js,45844,cb01ab29a2469f912810fd6d70448d73088ef7b892061f3cb45ee7af473b0974,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/natur.js,46050,af449f5c1f161d9c461146706d6507e5c2782c737d4b10b4c65ee27219bebde6,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/natur/ast.webp,50064,e81601d242e5a107ad4b0c10537b06076aa83a7df69d5a826bd67bcc2603149d,bearbeitet,ph:dry_branches_medium_01,CC0-1.0,vereinfacht
 der preis des Schweigens - Mainhardt 1768/natur/ast_n.jpg,152543,02b7f89ee4f6ba07aa8377c2b8e7d79b36606837cd89fc54d24ce18914a686b5,bearbeitet,ph:dry_branches_medium_01,CC0-1.0,vereinfacht
 der preis des Schweigens - Mainhardt 1768/natur/b_erde.webp,600394,726650a45e1ffd84e190e2d35058bf83c9f11bde7e487c317189eebb8587b117,bearbeitet,ph:mud_forest,CC0-1.0,"umgefärbt, Höhe errechnet"
@@ -301,7 +302,7 @@ der preis des Schweigens - Mainhardt 1768/natur/wurzel.webp,153864,30b9c0ddff5bc
 der preis des Schweigens - Mainhardt 1768/natur/wurzel_n.jpg,686208,1d2c9b29f0a87d3e6346f98844f2ddfb8dea285b742f9edd5f2e6636710e3c20,bearbeitet,ph:pine_roots,CC0-1.0,vereinfacht
 der preis des Schweigens - Mainhardt 1768/neben.js,54939,02f3a4020f4259ab0aeb7dd6c86800a4ca0be5b84f5dcd3a19362981ae1b3111,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/netz.js,14965,09f759cc14b2a8e961b0d79a6dc9cf69ead696c7a46892ef0621b224935fee96,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/optik.js,22545,a70e8700457c65df04b1052e79d802de303c676f2a97a503122140b8b8315c0a,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/optik.js,22832,20471cb3b1c1207627746a302f2e78854e8b7887a1814e0173d0d914bda54603,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/orte2.js,30001,ba54694c78f138d3053b5ca629498c8528700af501d6f0ab6d8f3a8cd912d14b,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/post.js,13491,84edcf9c41b8fd19665d65e3551e6ab5ac29855742b12e7d7a1ef328249511b1,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/schmied.js,22127,e986bc2152d7d25bd25d2335c3a1efdab9245cbdcfa17bbf493a02361fed7ce4,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
@@ -312,9 +313,9 @@ der preis des Schweigens - Mainhardt 1768/schrift/grenze_kursiv.woff,88076,46acd
 der preis des Schweigens - Mainhardt 1768/schwarm.js,11260,86add8f8fdd3ee08b6af144542d99ddcfc8ac78b22db0c0e3b3477ee58f00549,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/sieder.js,29982,2701d396908bb764be1a61d303e1aa703ab2fc57386846ac0e084706503a7c2e,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/silber.js,11137,2119977d8b0f04c3eb548cb4a1eed885bbb9c727084191460e94063ce8dcd868,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/spiel.js,113536,12317cc2d5519a5b7f9f83367d6fcaf8651034520c9494bdeb24608b7bacc29f,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/spiel.js,112790,07df59e1bddd08cdb56d0deef3dc289a957567174f075625bbfb9ee71388f156,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/stadt.js,17095,e63786e28a4bd7b49b35166a0515dfee34c984f2fc4586b7b426664fe4a087bb,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/start.js,22431,21e275220c5d98c80921583a97d17769a5f7362b36ee554552ff4ae31376878d,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/start.js,22330,5563836122529f1c00ea9b2dcab51fdf3276a777de3fdbd270514abd90af7dc0,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/story.js,44568,34c9e080794bb40319eb689fc338c3151dcc7ad85cf50c7d4249f5eebfb47e7c,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/stube.js,36635,9868f9628f370ea716f848eb0750c4cc539d6217acfd50b65e26cc4c27ea70a2,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/szene.js,53698,55fabebbaee1a8ccdf63c4cc0154ab3464ea78da5d7bfce254e76ed1f3798120,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
@@ -478,14 +479,14 @@ der preis des Schweigens - Mainhardt 1768/ton/wind.mp3,149949,61493d02a2c7265653
 der preis des Schweigens - Mainhardt 1768/trieb.js,21819,d2cfddde52a47803a4c1a2e13b5e08cc8682996b9def5ba8c7322ed660664d1b,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/uebung.js,4565,8679a8756bf96473611614195478041461a9a31b772894ba320b925d9a6efb64,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/vieh.js,5633,b4fcf1f8c3efd750b1c8a279f8117b7e040944859589da8230ee4b6617350595,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/volk.js,22122,0b431c5d56dba513dbb7925f2632eb6613dc8f5e6fcfd5b517f19f4e9517ebb1,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/volk.js,22124,0411112cbd095f3524d74301f00dba29bc65d28ae288972448dd72fa9b2ba4bd,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/voll.js,2944,1c4b8ce1c68e2e93982fdaafad9bd9c5739e2ed4a79f721c613388f12160306b,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/wasser.js,13470,19833fc36f4696f0db23543c93a78f47b7b6065db0dd21107e11250323b2b712,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/wasser.js,13491,33314cd7b10abbeae0c8e2046447e9c6cffa5ab28390ceb4259974f30c4d99df,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/welt.js,75742,2c2487d64cc2d00f7960d5777306da2c2c3d9c67e3a903b5e947f35fe6005cdb,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/werkstatt.js,33535,515ff4b5745a421cc4d669d44075051f035cc281be85eb18bd76e5a6d8ea16a6,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/werkstuecke.js,80093,02278fff62c6e1ffc48e02aa90d3cea527805ae276101041064be8be4fe967ba,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/werkzeug.js,32967,f9c4e44108e8eb34103c49e57eed1ef0de3bc1f0da770547e47a9bd5c7d0e322,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
-der preis des Schweigens - Mainhardt 1768/wild.js,67075,4cbf23bdc1e94ce9d7cc66c7f95a07e2ccb85c2134b6318b6ef29486368e084d,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/werkzeug.js,32990,bbb4229409a6a52ab72742bf736e6eb0b8ec64293b2cc20be4c60c8542a96d85,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
+der preis des Schweigens - Mainhardt 1768/wild.js,67331,6fb208991f74f17b25e8858d2e1ca90d1d42aa614ef700c9dbf671885445b7fd,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/zeuge.js,13034,232fcf70f19aa2c226a6e7b5d2854c2891026fd2d60d79f665fcdf6d66817c81,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/zeugetext.js,11171,0287e12455493a1de5973f435a8f175b07a21f6cbbb1319306f02eae6cf9ef36,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte
 der preis des Schweigens - Mainhardt 1768/zimmer.js,44862,954ee31cd001ccfaf725776e718c2ed19f7bb7e7e977c8f6047720fbd8a1066f,eigen,,GPL-3.0-only,eigener Programmtext und eigene Spieltexte

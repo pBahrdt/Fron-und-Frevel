@@ -88,6 +88,8 @@ Du brauchst nur einen aktuellen Browser. Der erste Start dauert etwas, denn der 
 | M, I, J | Karte, Beutel, Archiv | Runde Karte | große Karte |
 | V | Vollbild | Symbol im Hauptmenü | Vollbild |
 
+**Grafik:** In den Optionen von Niedrig bis Ultra oder automatisch. Unter „Einzeln anpassen“ gibt es Sichtweite, Detailtiefe, Gras, Schatten, bewegtes Licht, Lichteffekte, Kantenglättung, Auflösung und Bildrate. Auf Laptops mit zwei Grafikchips nimmt Windows oft den schwächeren: Einstellungen, System, Anzeige, Grafik, Browser hinzufügen, „Hohe Leistung“.
+
 <details>
 <summary>Lieber herunterladen und auf dem eigenen Rechner starten</summary>
 

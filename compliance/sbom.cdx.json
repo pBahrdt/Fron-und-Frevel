@@ -1,7 +1,7 @@
 {
  "bomFormat": "CycloneDX",
  "specVersion": "1.6",
- "serialNumber": "urn:uuid:b1c9d328-2aed-5ca4-a742-c7d9d875d7f0",
+ "serialNumber": "urn:uuid:1ae12631-36f6-5b89-97c2-c02bce80b33a",
  "version": 1,
  "metadata": {
   "component": {
@@ -2111,7 +2111,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "4a593675107395b8570b2b249be417e45bdef8d8fd9fcb4f2e1d24e5052488f4"
+     "content": "80d83ec2295c4ee9acd18ae92809fc7231e5f19ce40ff4a60ca8d49884467891"
     }
    ],
    "licenses": [
@@ -2311,7 +2311,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "eb18fdee6878f2b1a77c5c45b8fdd1f5b7d154780ed55e59ccf304e544992243"
+     "content": "f376718904ea953d375b8787dfe9b66e28b01a15c3cab67965afaa71509ed708"
     }
    ],
    "licenses": [
@@ -2611,7 +2611,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "534a7f88b0246f2cdcf908484f13d9214fb193ffb97bed716ce97c7e2e8afbef"
+     "content": "025684565ebc47c0200cdaac5752531466b75f1184ae8b1279f0b2b9be445c2f"
     }
    ],
    "licenses": [
@@ -2636,7 +2636,32 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "d64dc0b101349dd29eebe49d83ef3b2737cf3f9dbd52633253b4d31e02fff5a2"
+     "content": "6f7aaf2b3fd786a98041fc5eb61f3d9a97ad0fbd61de6dff9f0bb494cfbfe04e"
+    }
+   ],
+   "licenses": [
+    {
+     "expression": "GPL-3.0-only"
+    }
+   ],
+   "properties": [
+    {
+     "name": "werke",
+     "value": ""
+    },
+    {
+     "name": "bearbeitung",
+     "value": "eigener Programmtext und eigene Spieltexte"
+    }
+   ]
+  },
+  {
+   "type": "file",
+   "name": "der preis des Schweigens - Mainhardt 1768/grafik.js",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2e91dab78438abee9a9c9d6024afec34c1feeaa2ae1b600c2807aa2ef36a0f0c"
     }
    ],
    "licenses": [
@@ -2936,7 +2961,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "68a622d218f0fc146b32a2208ca9f222da1ea89d3e56f8977df1a7cdc681bf99"
+     "content": "ce2ab7ada7b0f9cffdb25c221cf40652f72d7d19b63f1345f44da3f27a6bef9d"
     }
    ],
    "licenses": [
@@ -3086,7 +3111,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "2ae909737a66d355f23c15c0c8a2d44b0ffae34acd230ec2acf3304d11e844f4"
+     "content": "3ca740477ff08ddf4f3bf6a80a5bf8ebfa84ecc0f78e0663b6229737f3992aab"
     }
    ],
    "licenses": [
@@ -3136,7 +3161,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "8544f01ac91eb1d64374d2f58c27d77ba5378ff56df399548f759a3435e4f039"
+     "content": "d00e291317e15955b7e093f1ebe1a51359c65bb265e0465946c63842fd63fbfe"
     }
    ],
    "licenses": [
@@ -8036,7 +8061,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "28d8c3bbb0cbca781a3ca4916023f62fd4a3dbbedd10bbe65a61e2b1cdc9c43b"
+     "content": "f3559ebf1e8819dae55be5b224f51312ef6fa7dbae8fecba26919e5d4f01fb49"
     }
    ],
    "licenses": [
@@ -8161,7 +8186,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "cb01ab29a2469f912810fd6d70448d73088ef7b892061f3cb45ee7af473b0974"
+     "content": "af449f5c1f161d9c461146706d6507e5c2782c737d4b10b4c65ee27219bebde6"
     }
    ],
    "licenses": [
@@ -9411,7 +9436,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "a70e8700457c65df04b1052e79d802de303c676f2a97a503122140b8b8315c0a"
+     "content": "20471cb3b1c1207627746a302f2e78854e8b7887a1814e0173d0d914bda54603"
     }
    ],
    "licenses": [
@@ -9686,7 +9711,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "12317cc2d5519a5b7f9f83367d6fcaf8651034520c9494bdeb24608b7bacc29f"
+     "content": "07df59e1bddd08cdb56d0deef3dc289a957567174f075625bbfb9ee71388f156"
     }
    ],
    "licenses": [
@@ -9736,7 +9761,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "21e275220c5d98c80921583a97d17769a5f7362b36ee554552ff4ae31376878d"
+     "content": "5563836122529f1c00ea9b2dcab51fdf3276a777de3fdbd270514abd90af7dc0"
     }
    ],
    "licenses": [
@@ -13836,7 +13861,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "0b431c5d56dba513dbb7925f2632eb6613dc8f5e6fcfd5b517f19f4e9517ebb1"
+     "content": "0411112cbd095f3524d74301f00dba29bc65d28ae288972448dd72fa9b2ba4bd"
     }
    ],
    "licenses": [
@@ -13886,7 +13911,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "19833fc36f4696f0db23543c93a78f47b7b6065db0dd21107e11250323b2b712"
+     "content": "33314cd7b10abbeae0c8e2046447e9c6cffa5ab28390ceb4259974f30c4d99df"
     }
    ],
    "licenses": [
@@ -13986,7 +14011,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "f9c4e44108e8eb34103c49e57eed1ef0de3bc1f0da770547e47a9bd5c7d0e322"
+     "content": "bbb4229409a6a52ab72742bf736e6eb0b8ec64293b2cc20be4c60c8542a96d85"
     }
    ],
    "licenses": [
@@ -14011,7 +14036,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "4cbf23bdc1e94ce9d7cc66c7f95a07e2ccb85c2134b6318b6ef29486368e084d"
+     "content": "6fb208991f74f17b25e8858d2e1ca90d1d42aa614ef700c9dbf671885445b7fd"
     }
    ],
    "licenses": [
